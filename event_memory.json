@@ -4882,5 +4882,29 @@
     "symbol": "FILER",
     "title": "8-K - Franklin BSP Capital Corp (0001825248) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "82073d022f65b26955fea6a846b520f72239e5c80c66d058c9bd86f8d4045908": {
+    "first_alert_at": "2026-12-04T22:39:52.069228+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Polomar Health Services, Inc. (0001265521) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "450446fb550997f0ab0896abf7c0c31ad9fe8d4c2d58f281439d1e1494045b05": {
+    "first_alert_at": "2026-12-04T22:39:53.429876+00:00",
+    "symbol": "FILER",
+    "title": "8-K - CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "97eb1b13638ab0ed31b80bb6d524000cf7e5ed3f6bc4a1cb70ed85b7c6d0e358": {
+    "first_alert_at": "2026-12-04T22:40:00.476869+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Life360, Inc. (0001581760) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "88421646ce7dc720b512ca39af7e1265469dcfce0ff09c14f00434304c28ded6": {
+    "first_alert_at": "2026-12-04T22:40:02.942038+00:00",
+    "symbol": "FILER",
+    "title": "8-K - HALLADOR ENERGY CO (0000788965) (Filer)",
+    "event_family": "M_AND_A"
   }
 }

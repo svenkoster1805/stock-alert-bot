@@ -12426,5 +12426,67 @@
       "is_already_priced": false,
       "notes": "Het evenement is een 8-K filing, wat doorgaans betrouwbaar is, maar de toekomstige datum is problematisch."
     }
+  },
+  {
+    "time": "2026-12-04T22:39:52.698264+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Polomar Health Services, Inc. (0001265521) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "AI-review tijdelijk niet beschikbaar.",
+      "why_nl": "De eerste melding is uitsluitend op bron en eventregels verstuurd.",
+      "risk_nl": "Controleer de originele bron zelf.",
+      "invalidation_nl": "Geen tweede review beschikbaar.",
+      "is_already_priced": false,
+      "notes": ""
+    }
+  },
+  {
+    "time": "2026-12-04T22:39:59.728706+00:00",
+    "symbol": "FILER",
+    "title": "8-K - CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Charles River Laboratories International heeft een Form 8-K ingediend bij de SEC met betrekking tot een materiële definitieve overeenkomst en een directe financiële verplichting.",
+      "why_nl": "Een materiële definitieve overeenkomst kan duiden op een strategische overname of fusie die de bedrijfsstructuur en waarde direct beïnvloedt.",
+      "risk_nl": "De specifieke contractwaarden, overnamebedragen en verdere economische voorwaarden ontbreken in de huidige samenvatting.",
+      "invalidation_nl": "Zonder openbaarmaking van de financiële details en voorwaarden uit de bijlagen is er onvoldoende basis om economische impact te berekenen.",
+      "is_already_priced": false,
+      "notes": "Details zijn afkomstig uit een SEC 8-K indiening zonder verdere economische specificaties."
+    }
+  },
+  {
+    "time": "2026-12-04T22:40:02.219742+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Life360, Inc. (0001581760) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Life360 heeft een 8-K formulier ingediend bij de SEC met betrekking tot het aangaan en beëindigen van materiële definitieve overeenkomsten. Verdere contractwaarden of inhoudelijke voorwaarden zijn nog niet bekendgemaakt.",
+      "why_nl": "Het sluiten of beëindigen van materiële overeenkomsten kan een directe materiële impact hebben op de operationele gang van zaken en de toekomstige waardering van het bedrijf. Dit maakt het evenement potentieel koersgevoelig.",
+      "risk_nl": "De exacte financiële implicaties, contractwaarden en de specifieke aard van de aangegane of beëindigde overeenkomsten ontbreken in deze melding. Zonder deze details is het risico op misinterpretatie groot.",
+      "invalidation_nl": "Zolang de officiële documentatie of de exacte voorwaarden van de overeenkomsten niet publiekelijk zijn ingezien, ontbreekt de feitelijke basis voor een beleggingsbeslissing.",
+      "is_already_priced": false,
+      "notes": "Wacht op het volledige SEC-document voor de details van Item 1.01 en 1.02."
+    }
+  },
+  {
+    "time": "2026-12-04T22:40:02.942065+00:00",
+    "symbol": "FILER",
+    "title": "8-K - HALLADOR ENERGY CO (0000788965) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
   }
 ]
