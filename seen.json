@@ -1,534 +1,4 @@
 {
-  "067e246cdb2b1792b4e2ab5b7754f2514a7eb84fac3d83c7895c14ef7e3a4dd8": {
-    "first_seen": "2026-10-21T23:11:54.250337+00:00",
-    "title": "8-K - CrossAmerica Partners LP (0001538849) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "70adb60bdcee3bda3e03cf724c49235d32c87d90695d2d215387d9e94b1c0383": {
-    "first_seen": "2026-10-21T23:11:54.250347+00:00",
-    "title": "8-K - NETSTREIT Corp. (0001798100) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "4704d6836df9a3727455b278ac96c261e8fd753ef3cb23d9266b057708dca991": {
-    "first_seen": "2026-10-21T23:11:54.250356+00:00",
-    "title": "8-K - Dell Technologies Inc. (0001571996) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "dd0dde69b75ed7ba9067fb84424dcfdfeb0ffc133245258eca8770658d209224": {
-    "first_seen": "2026-10-21T23:11:54.250366+00:00",
-    "title": "8-K - SOAR AI, Inc. (0001853070) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "8584796ad4a803f358f3a6466da9a04db2dad41b7720a0f3252d974f29ff8256": {
-    "first_seen": "2026-10-21T23:11:54.250376+00:00",
-    "title": "8-K - BANNER CORP (0000946673) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "cab287bf2bf07c38ce2aa952e0851031f8766fc2107502e60259f86917330bc9": {
-    "first_seen": "2026-10-21T23:11:54.250386+00:00",
-    "title": "8-K - Home Federal Bancorp, Inc. of Louisiana (0001500375) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "68cc0be71b8acb6dc4fd7416706f4534f65676f927cf3752249ce83ff89b2f99": {
-    "first_seen": "2026-10-21T23:11:54.250395+00:00",
-    "title": "8-K - FIRST INDUSTRIAL LP (0001033128) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "5593b95ed4d9fa0b7280f3d3687151ada914df77b76f86bc20f4b09fcc860e54": {
-    "first_seen": "2026-10-21T23:11:54.250404+00:00",
-    "title": "8-K - FIRST INDUSTRIAL REALTY TRUST INC (0000921825) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "ad5a0a441db7e8136361b5ac176ed0a1cbbf3db7a66d9105546e7e585d3b7e76": {
-    "first_seen": "2026-10-21T23:11:54.250414+00:00",
-    "title": "6-K - BrasilAgro - Brazilian Agricultural Real Estate Co (0001499849) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "0bf8f142e07755a18cd8e9baaba76d01e92349fc7bfe57bad969601b8f2a9f42": {
-    "first_seen": "2026-10-21T23:11:54.250425+00:00",
-    "title": "6-K - Cadeler A/S (0001978867) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "7366d8b0c370f709c9c4a02acd829045e17a71e9c35f0b4454bd66fba530841c": {
-    "first_seen": "2026-10-21T23:11:54.250434+00:00",
-    "title": "6-K - Moolec Science SA (0001937737) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "c97f1abafea84e3c3013f0d70cdca8fdd1e7f4b5b8cf78af1e044129a342c069": {
-    "first_seen": "2026-10-21T23:11:54.250444+00:00",
-    "title": "6-K - Genius Group Ltd (0001847806) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "e810c5fdac872802a692c4560f767a84d7d6869f03f6b3c6730639fb112a14b4": {
-    "first_seen": "2026-10-21T23:11:54.250454+00:00",
-    "title": "6-K - Aris Mining Corp (0001964504) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "6a25d1ddd2e47281af3ce847a4c82af3f7dfab67abef5e1f29cab9a39d433274": {
-    "first_seen": "2026-10-21T23:11:54.250465+00:00",
-    "title": "6-K - China SXT Pharmaceuticals, Inc. (0001723980) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "45770c36368b5046957312eeb906ee81cf95ff299e97f5a576ce15db478f5795": {
-    "first_seen": "2026-10-21T23:11:54.250476+00:00",
-    "title": "6-K - WF Holding Ltd (0001980210) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "ae1118ce00da343aa5e96504336278325a9cef92dfa107aa9d4242277d7fd513": {
-    "first_seen": "2026-10-21T23:11:54.250485+00:00",
-    "title": "6-K - Micropolis AI Robotics (0001993431) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "9f114ea3b520aef99a25e6512ffb923360d69dc81820ff3f2247584dd47c6c18": {
-    "first_seen": "2026-10-21T23:11:54.250495+00:00",
-    "title": "6-K - Forcendra Holding Ltd (0001951294) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "0e2f11e77daef7e6ac470724b7f689928bf632ede287ef896b6c3ca897a2fad0": {
-    "first_seen": "2026-10-21T23:11:54.250506+00:00",
-    "title": "6-K - CENTRAL PUERTO S.A. (0001717161) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "e4e11e7a2236adb138516b3aa3acffaf4fc67bfd9ae9df83cf847ff279a47263": {
-    "first_seen": "2026-10-21T23:11:54.250516+00:00",
-    "title": "6-K - ASCENTAGE PHARMA GROUP INTERNATIONAL (0002023311) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "9aa1534a355f976c8638ab2e5c00d06a57729de4cbad0fdfdb50a3a0b14decfb": {
-    "first_seen": "2026-10-21T23:11:54.250526+00:00",
-    "title": "6-K - IAMGOLD CORP (0001203464) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "f5a0667d633c01d4ad88ac5e6425d65b8eaa898b105c382ceaf14dc95593b7ce": {
-    "first_seen": "2026-10-21T23:11:54.250536+00:00",
-    "title": "6-K - Helus Pharma Inc. (0001833141) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "8bd81961246778736a68f9925cee77ba9db0c3222deacf069edb7909532d1fef": {
-    "first_seen": "2026-10-21T23:11:54.250547+00:00",
-    "title": "6-K - Vinci Compass Investments Ltd. (0001826286) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "ada0077c14cd02713c15cce91b4e2c8047f0675fc08277f67f42e0aff3e1cd37": {
-    "first_seen": "2026-10-21T23:11:54.250557+00:00",
-    "title": "6-K - INLIF Ltd (0001991592) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "3365de577bed0eefb6f80ef3fbca9f347ed4f2c291784b1fb37de8de9680481c": {
-    "first_seen": "2026-10-21T23:11:54.250568+00:00",
-    "title": "6-K - STAK Inc. (0002002453) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "e02454a820b9d43083c76945e5eb886a4a881bcd14f438c4c32667dd46c3594b": {
-    "first_seen": "2026-10-21T23:11:54.250578+00:00",
-    "title": "6-K - Zhihu Inc. (0001835724) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "c562e51f799906a0365ef5c10fc04ff366c69e30729bbcbdbe5ebdb63b3ac743": {
-    "first_seen": "2026-10-21T23:11:54.250588+00:00",
-    "title": "6-K - Caesarstone Ltd. (0001504379) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "b323c5cccbb53b414926e470fa84b1fdc757676d2886b8ff0a71ea93cbabf2a6": {
-    "first_seen": "2026-10-21T23:11:54.250612+00:00",
-    "title": "6-K - Genenta Science S.p.A. (0001838716) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "f298fa6b3119dfc4c0dd57ebaf4501be63619dafb9c7912adcc86e8078d8a0d4": {
-    "first_seen": "2026-10-21T23:11:54.250622+00:00",
-    "title": "6-K - Brainsway Ltd. (0001505065) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "0fc08457099291aa4612317c4f0d954d0fae49e87c8382e1549ba7bd6fd52a7c": {
-    "first_seen": "2026-10-21T23:11:54.250631+00:00",
-    "title": "6-K - VTEX (0001793663) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "000d228a9dad55562328f70558b95ccdf3b28062e281631ada8cb04263da40f7": {
-    "first_seen": "2026-10-21T23:11:54.250642+00:00",
-    "title": "6-K - ChowChow Cloud International Holdings Ltd (0002041829) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "7b46b17cb6161717b3ccb97a9c2ecfafc15a4d45fb9ad65e2bc064c17986ca61": {
-    "first_seen": "2026-10-21T23:11:54.250653+00:00",
-    "title": "6-K - TECK RESOURCES LTD (0000886986) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "0e3cbc0bde925f62ace352b8b404a86994915473092393fe4af3ddc8ad051412": {
-    "first_seen": "2026-10-21T23:11:54.250664+00:00",
-    "title": "6-K - QUARTZ MOUNTAIN RESOURCES LTD (0000811522) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "a450d8af76fd52a4a6cacde11be0cbd31e0423aa81bbf143784da50491e6f08f": {
-    "first_seen": "2026-10-21T23:11:54.250675+00:00",
-    "title": "6-K - GeoPark Ltd (0001464591) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "f6f2348ce8dfbf387006943a9543b35ffa1689c100a69825de2f8e9c466ce2f4": {
-    "first_seen": "2026-10-21T23:11:54.250686+00:00",
-    "title": "6-K - Hudbay Minerals Inc. (0001322422) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "62a84d7b18729a96ccc84da6280b0312ffa384190a89f84a63367196e7bc5a3d": {
-    "first_seen": "2026-10-21T23:11:54.250696+00:00",
-    "title": "6-K - VODAFONE GROUP PUBLIC LTD CO (0000839923) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "89dc2355c3e714b1bf63d8ead2c0d7850261f575294ff69979d9f6fce902e52d": {
-    "first_seen": "2026-10-21T23:11:54.250728+00:00",
-    "title": "Form 4 DRUGS MADE IN AMERICA ACQUISITION CORP. For: 21 October - Investing.com Australia",
-    "publisher": "Investing.com Australia"
-  },
-  "4113ec6556486182e0c256534cc35cf7390fe6d8fcc1db73039cf38e46107475": {
-    "first_seen": "2026-10-21T23:11:55.142408+00:00",
-    "title": "TD Synnex Corp (SNX) President, North America Reyna Thompson Sel - GuruFocus",
-    "publisher": "GuruFocus"
-  },
-  "62d14c2293280f648221583643a39d53919cf84cb1d2f56106ccd35115bcd285": {
-    "first_seen": "2026-10-21T23:11:55.142435+00:00",
-    "title": "Invercargill motorcycle business owes more than $535,000 after liquidation - Indian Weekender",
-    "publisher": "Indian Weekender"
-  },
-  "d1b16111e4f08b5d54078639d14d27deb24d4e73657fbc88f4efff6d4e40e473": {
-    "first_seen": "2026-10-21T23:11:55.142449+00:00",
-    "title": "MAT Stock Closes Flat As Southeastern Reportedly Prepares Proxy Fight To Force Sale Of The Barbie Maker - Asianet Newsable",
-    "publisher": "Asianet Newsable"
-  },
-  "ccf925935892b17a3472bd7cf15ab80aa9cd1df4b9b9cd82aeb17f06a41b4892": {
-    "first_seen": "2026-10-22T11:20:29.659682+00:00",
-    "title": "8-K - Edible Garden AG Inc (0001809750) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "2e4e1a93f7d63a3ac1e2a1760638feadc89bbf0489c417de2b86a74333c35ff6": {
-    "first_seen": "2026-10-22T11:20:29.967328+00:00",
-    "title": "8-K - CIVISTA BANCSHARES, INC. (0000944745) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "d58a33b2a1d457401e0d3a3fa0bc8a5d76d605de687572e3529db2bd0608f35f": {
-    "first_seen": "2026-10-22T11:20:29.967379+00:00",
-    "title": "8-K - Sagimet Biosciences Inc. (0001400118) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "75a5a37e62e4609005d63d9ad9b80a0b9f62806738639b5723257ffb2dda2c0c": {
-    "first_seen": "2026-10-22T11:20:29.967400+00:00",
-    "title": "8-K - MSC INDUSTRIAL DIRECT CO INC (0001003078) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "99cb7d201ecb265064e1ec722059ec4b4c344c6164e07a9e9b36c297e6836cc9": {
-    "first_seen": "2026-10-22T11:20:29.967419+00:00",
-    "title": "8-K - VALLEY NATIONAL BANCORP (0000714310) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "ef126a07c479ca726b950f11bba09744995255ec2352479e72adba2d98d291ab": {
-    "first_seen": "2026-10-22T11:20:29.967436+00:00",
-    "title": "8-K - COMCAST CORP (0001166691) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "fcc8f06fe52359b560acf09c8e5f2eec754e74ef76f6e5736cc30522455b76c8": {
-    "first_seen": "2026-10-22T11:20:29.967451+00:00",
-    "title": "8-K - Village Farms International, Inc. (0001584549) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "285b000bb91f66e62c8c3f1b3de1a6b9786fc48c5693e6decdd9b53826843002": {
-    "first_seen": "2026-10-22T11:20:29.967475+00:00",
-    "title": "8-K - Korro Bio, Inc. (0001703647) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "5a8f6931694bae687a6fbfdcc6c067d8781fc5b668b286aec09b7f47d252dd0c": {
-    "first_seen": "2026-10-22T11:20:29.967492+00:00",
-    "title": "8-K - VISTEON CORP (0001111335) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "be7b50f392401abd99e366a7cbcb45211e4e4a217231c621fa3132029d7888a1": {
-    "first_seen": "2026-10-22T11:20:29.967508+00:00",
-    "title": "8-K - CBRE GROUP, INC. (0001138118) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "5f043e2d944200e5e7f6a19a100fb3dde62b200ae0d1e3826e62392ef1aa9966": {
-    "first_seen": "2026-10-22T11:20:29.967523+00:00",
-    "title": "8-K - ROPER TECHNOLOGIES INC (0000882835) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "01b400056dfcc67dedc31c8e051d658a4454ab5dd4e89752dc4556c6a9b266a1": {
-    "first_seen": "2026-10-22T11:20:29.967537+00:00",
-    "title": "8-K - PROCTER & GAMBLE Co (0000080424) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "080956106aba445d23bd01c644ec53a894a83f0cc3f1f1df8190ef9421c352ad": {
-    "first_seen": "2026-10-22T11:20:29.967553+00:00",
-    "title": "8-K - FRACTYL HEALTH, INC. (0001572616) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "8b3c5225f75b4a2f150c3b382b9a14afaf5afa0386c9afb124819198bb5de82e": {
-    "first_seen": "2026-10-22T11:20:29.967566+00:00",
-    "title": "8-K - DOVER Corp (0000029905) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "31138363b487194336f3ec63711031f9c726b394bbdc7eed87cf94dcfeb32065": {
-    "first_seen": "2026-10-22T11:20:29.967580+00:00",
-    "title": "8-K - POPULAR, INC. (0000763901) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "3eeafcb18bb9513b9890c365ef7549e454a6b573120bd8c8f24d9a25be84fd8e": {
-    "first_seen": "2026-10-22T11:20:29.967593+00:00",
-    "title": "8-K - UNITED THERAPEUTICS Corp (0001082554) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "36612dfe848ac2b1c563d52cafc39c5cc1c9143f21c525c8939e102da8ac92af": {
-    "first_seen": "2026-10-22T11:20:29.967607+00:00",
-    "title": "8-K - Forgent Power Solutions, Inc. (0002080126) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "835ecb9ba79ad3936b58d4d2e7fbb40f8da49fe7ea2d23b1fff6ed49a3a92320": {
-    "first_seen": "2026-10-22T11:20:29.967620+00:00",
-    "title": "8-K - American Airlines Group Inc. (0000006201) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "6a48e79e79dbfcfc329726d7fb1f6037b3eb60654b90c7bcf7e6bb47f2767b46": {
-    "first_seen": "2026-10-22T11:20:29.967633+00:00",
-    "title": "8-K - AMERICAN AIRLINES, INC. (0000004515) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "eeb344a98d5e9a003d6e164ffaf2c1d3f9bb27f4e361344713053965f6aabc07": {
-    "first_seen": "2026-10-22T11:20:29.967646+00:00",
-    "title": "8-K - Biohaven Ltd. (0001935979) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "8303e2f70c480f96702b0ffa253b0ce84c67168789c54ed8009c94073ef59bc8": {
-    "first_seen": "2026-10-22T11:20:29.967658+00:00",
-    "title": "8-K - DOW INC. (0001751788) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "cbba1e4b3c022cd0b777702802aa391b44eef9d0f82a2baa1980001e4b8b8ef4": {
-    "first_seen": "2026-10-22T11:20:29.967672+00:00",
-    "title": "8-K - L3HARRIS TECHNOLOGIES, INC. /DE/ (0000202058) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "aca5363b19ef10e9ac2234ce8ac9b45c1b15fc55a8482ceb8316b69a8a94d8eb": {
-    "first_seen": "2026-10-22T11:20:29.967685+00:00",
-    "title": "8-K - BREAD FINANCIAL HOLDINGS, INC. (0001101215) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "b42d88051962cc3c3984a39cdf02b2a5797f335fcea875effcd6fbf412ed0415": {
-    "first_seen": "2026-10-22T11:20:29.967699+00:00",
-    "title": "8-K - RYDER SYSTEM INC (0000085961) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "14842a499c20d71f91ad65ea07aa7c9761e97f275dae203c9d2ee6a84e38a2e3": {
-    "first_seen": "2026-10-22T11:20:29.967712+00:00",
-    "title": "8-K - Greenpro Capital Corp. (0001597846) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "effe5cff98f20074315616e8f6fab47ba863503196e53b1d5f2db47a1e8af2ea": {
-    "first_seen": "2026-10-22T11:20:29.967725+00:00",
-    "title": "8-K - Blackstone Inc. (0001393818) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "c616d9fc571c8d50ead062ef0dae48e703aa80c9da71654d9de8594574ee0e1c": {
-    "first_seen": "2026-10-22T11:20:29.967738+00:00",
-    "title": "8-K - QUEST DIAGNOSTICS INC (0001022079) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "a5452483fc7ffd0611271703c4457a6ce9ad2e54099abef3dbd135148a9b2ae3": {
-    "first_seen": "2026-10-22T11:20:29.967750+00:00",
-    "title": "8-K - Kontoor Brands, Inc. (0001760965) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "e7a661db0b1651071149c5d6baa0a07c9a8b5559d8559583bbb8f0ae07a21c67": {
-    "first_seen": "2026-10-22T11:20:29.967763+00:00",
-    "title": "8-K - DARLING INGREDIENTS INC. (0000916540) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "112cde84d14ef8987d95304a1a671cc2cf79d4a4478d65d84a369cf287ba8e8a": {
-    "first_seen": "2026-10-22T11:20:29.967775+00:00",
-    "title": "8-K - QUEST DIAGNOSTICS INC (0001022079) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "1337c781f02ac53836b5e72686b7e3790c1b766c9c30ef1d062e80be92c61093": {
-    "first_seen": "2026-10-22T11:20:29.967790+00:00",
-    "title": "8-K - Blackstone Real Estate Income Trust, Inc. (0001662972) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "afdd257727effc5d8aad1ba713ed79d7fdc4c7161f79eeffc6a2820aeaba03bc": {
-    "first_seen": "2026-10-22T11:20:29.967805+00:00",
-    "title": "8-K - BREAD FINANCIAL HOLDINGS, INC. (0001101215) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "59efa4fec8039520318b799e81d91fd7ee587c535b0bd32b7d50f93dfe8d63c1": {
-    "first_seen": "2026-10-22T11:20:29.967818+00:00",
-    "title": "8-K - LINDSAY CORP (0000836157) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "2b90391e0fb30cefd65f7cb9d9fa8f390293d2cc7403ee7be12b5f42057c773a": {
-    "first_seen": "2026-10-22T11:20:29.967833+00:00",
-    "title": "8-K - Blackstone Multi-Strategy Hedge Fund L.P. (0002095486) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "bcd344293a1e6280bab54cbea15a8a9bb63bc9ae12536b45e9dd859da27b2ff5": {
-    "first_seen": "2026-10-22T11:20:29.967847+00:00",
-    "title": "8-K - Blackstone Infrastructure Strategies (TE) L.P. (0002050229) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "bc8e4096e1142c57627b3076e8cdd99afff4ea44376f29cd2cf6e335fd7e2292": {
-    "first_seen": "2026-10-22T11:20:30.249880+00:00",
-    "title": "8-K - Blackstone Infrastructure Strategies L.P. (0002030772) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "6b28c1378be24a48c7fba33ab94f01bc66d15a1c4771dc131bd44355d356e558": {
-    "first_seen": "2026-10-22T11:20:30.582810+00:00",
-    "title": "8-K - Blackstone Private Equity Strategies Fund (TE) L.P. (0001953940) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "f25cbed72c85038225b63c26e2ae3f7258e6467f758ee5b5133f4adcb93b551f": {
-    "first_seen": "2026-10-22T11:20:30.582843+00:00",
-    "title": "8-K - Blackstone Private Equity Strategies Fund L.P. (0001930054) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "acd810fe52fb79f9005539f65cf216b2ff2e85043ba90d6e7a94e99bf449f5fa": {
-    "first_seen": "2026-10-22T11:20:30.582861+00:00",
-    "title": "8-K - Blackstone Private Credit Fund (0001803498) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "dcf5aa3088df67fa3940962cabb8f35191249853fc2b1f58e40f5b83721ef162": {
-    "first_seen": "2026-10-22T11:20:30.582877+00:00",
-    "title": "8-K - Curbline Properties Corp. (0002027317) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "03f38ecca1f34ba0b2406838aac680887ee115d29ae49d25572365e8f70c1bb1": {
-    "first_seen": "2026-10-22T11:20:30.582891+00:00",
-    "title": "8-K - Snap-on Inc (0000091440) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "9dd03493231773f66571538b3a83d05d519ddf8e6f3601b15de07a0b71a3c86d": {
-    "first_seen": "2026-10-22T11:20:30.582904+00:00",
-    "title": "8-K - Amalgamated Financial Corp. (0001823608) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "d8c872877f4ae8ae1ed04e441428e2fdcfed52d6bed3c1b1b34a7bda39f72ec7": {
-    "first_seen": "2026-10-22T11:20:30.582918+00:00",
-    "title": "8-K - Varex Imaging Corp (0001681622) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "c0e130af405fdadef79005c4131a0ad07554bd6cb6ed64d499e07ae5acb1aecc": {
-    "first_seen": "2026-10-22T11:20:30.582931+00:00",
-    "title": "8-K - Lazard, Inc. (0001311370) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "bb3f2088054cd00442bd7979d7331b5fe7199b520aaabc84bb1e184c77cb3311": {
-    "first_seen": "2026-10-22T11:20:30.582944+00:00",
-    "title": "8-K - INSTEEL INDUSTRIES INC (0000764401) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "ba35fcd3cda3ffa06226500bac822efd08ce8f3ab649ea55bfeec15cdab0607e": {
-    "first_seen": "2026-10-22T11:20:30.582957+00:00",
-    "title": "8-K - LOCKHEED MARTIN CORP (0000936468) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "756d277b2570a8c158e7764b036bbc65d7fc27f410d3971ff62d155ed7a8c69e": {
-    "first_seen": "2026-10-22T11:20:30.582970+00:00",
-    "title": "8-K - HUNTINGTON BANCSHARES INC /MD/ (0000049196) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "aa75741611edab75c54016d379ee475c0ba51df8a208d68a9e01593201035ed9": {
-    "first_seen": "2026-10-22T11:20:30.582983+00:00",
-    "title": "8-K - Greenland Energy Co (0002093507) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "f8595279141fb6a10f2a17eee2ae18cabe50ec46bb44cb32f1bcd9d3fc1c51e8": {
-    "first_seen": "2026-10-22T11:20:30.582995+00:00",
-    "title": "8-K - Gentherm Inc (0000903129) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "7a518a90312977970230c25158c36ee9a18d0082310349ab289d9d59397e3e49": {
-    "first_seen": "2026-10-22T11:20:30.583008+00:00",
-    "title": "8-K - COGNITION THERAPEUTICS INC (0001455365) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "80b106cbcbca413b59f972f45002c33aeed2a9d8a6f28ddc8553e48ba69daf58": {
-    "first_seen": "2026-10-22T11:20:30.583021+00:00",
-    "title": "6-K - ASTRAZENECA PLC (0000901832) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "cb356f926ad48b0c3b9532363c73b0fc8799e7b28bf1d7fe0dec7ab00f28eed4": {
-    "first_seen": "2026-10-22T11:20:30.583035+00:00",
-    "title": "6-K - Linkage Global Inc (0001969401) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "31a2f7194a06d2bfecf1eb4b693366225dc64d913f1e63c7e77d641a24cbb185": {
-    "first_seen": "2026-10-22T11:20:30.583048+00:00",
-    "title": "6-K - Pharming Group N.V. (0001828316) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "57531cdc1dbd5a0c9851d3beda749bd6146ce4905938f0657d5decdaf975aea0": {
-    "first_seen": "2026-10-22T11:20:30.583062+00:00",
-    "title": "6-K - Gunnison Copper Corp. (0001514860) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "97521f21cbea1ca25f38605d6369096d571d9ee7af28781ad0cd66be67225092": {
-    "first_seen": "2026-10-22T11:20:30.583077+00:00",
-    "title": "6-K - RENTOKIL INITIAL PLC /FI (0000930157) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "138b7ab64ad961e8f7696487509a9c7e1a3b1193a05f84734785bd5b0f4ed1df": {
-    "first_seen": "2026-10-22T11:20:30.583091+00:00",
-    "title": "6-K - Critical Metals Corp. (0001951089) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "6d50dbb8fc72ffd9497d9eda63259c8df05121b93117aa8129056132cfdb3ba7": {
-    "first_seen": "2026-10-22T11:20:30.583104+00:00",
-    "title": "6-K - RELX PLC (0000929869) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "e0f2fc900fdf8ed963f431f6d8469c07de76d29718ceed536b7d2b0fccb38d9d": {
-    "first_seen": "2026-10-22T11:20:30.583117+00:00",
-    "title": "6-K - CERAGON NETWORKS LTD (0001119769) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "2f74b4e0cda80380e1cab6351bc608854e038a718820f8e3aa067497d022ee20": {
-    "first_seen": "2026-10-22T11:20:30.583131+00:00",
-    "title": "6-K - RENTOKIL INITIAL PLC /FI (0000930157) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "b0617f9ed9f7c5f746fbbdeb899c854fe4b548e4cf92e2ec7c8eca26ae5da06d": {
-    "first_seen": "2026-10-22T11:20:30.583144+00:00",
-    "title": "6-K - Grande Group Ltd/HK (0002027722) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "e17fdd3176f0a31e16ea1719d4ce75b9e993b59475644d022f310c098782aee5": {
-    "first_seen": "2026-10-22T11:20:30.583157+00:00",
-    "title": "6-K - CEMENTOS PACASMAYO SAA (0001221029) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "44720219bdcac2fea5c76d44aadc3294353c1d37da6638edb16b58a4c68abbfd": {
-    "first_seen": "2026-10-22T11:20:30.583170+00:00",
-    "title": "6-K - PEARSON PLC (0000938323) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "a02c9b69f90189e86b5700cae7722043f3c580a28aaa7674f96fe0a2460cbd78": {
-    "first_seen": "2026-10-22T11:20:30.583184+00:00",
-    "title": "6-K - Ermenegildo Zegna N.V. (0001877787) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "c8c7c41cc2063546a842d736e486f47e534cfd47d045bd2a7df99db98956de01": {
-    "first_seen": "2026-10-22T11:20:30.583196+00:00",
-    "title": "6-K - XCHG Ltd (0001979887) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "d70b517b553f2ed78a43280b9c25008a6e29dc671d3792fb455082c1eafc87b8": {
-    "first_seen": "2026-10-22T11:20:30.583221+00:00",
-    "title": "6-K - INTERCONTINENTAL HOTELS GROUP PLC /NEW/ (0000858446) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "48aeea5afd875a6350090cb53bbeed9fa61efb4510d392cc3ccfc0f7c7f0d472": {
-    "first_seen": "2026-10-22T11:20:30.583234+00:00",
-    "title": "6-K - CEMENTOS PACASMAYO SAA (0001221029) (Filer)",
-    "publisher": "SEC.gov"
-  },
-  "1706fb5b8d630d826da6b934e6580866f4f78bf36c62d7acbb2d8fe28dacbc73": {
-    "first_seen": "2026-10-22T11:20:30.583247+00:00",
-    "title": "6-K - TJGC GROUP Ltd (0001969928) (Filer)",
-    "publisher": "SEC.gov"
-  },
   "319ee433b61396e5d7d616f65d75f76eff90c44cc1b5e2e3155c8614f07d3953": {
     "first_seen": "2026-10-22T11:20:30.583281+00:00",
     "title": "6-K - BARCLAYS PLC (0000312069) (Filer)",
@@ -39998,5 +39468,535 @@
     "first_seen": "2026-12-11T02:03:38.514935+00:00",
     "title": "Coca-Cola (KO) Reshuffles North America Leadership, Is The Stock Fully Valued? - Simply Wall St",
     "publisher": "Simply Wall St"
+  },
+  "bbdf0d5265f1f8a1a82a4915003ad7491869f7140afe241b1087e418235e6be7": {
+    "first_seen": "2026-12-11T22:59:21.035903+00:00",
+    "title": "8-K - Brand Engagement Network Inc. (0001838163) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "ddb52555f9c6ee2fd7ea004e0996f9fca2a811af6989f64d0da46957d248a5f6": {
+    "first_seen": "2026-12-11T22:59:21.035933+00:00",
+    "title": "8-K/A - Brand Engagement Network Inc. (0001838163) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "0f3d3f116d593e1f78f100b822df0c681adb283ab146f8c1500d8f54d6c0f08b": {
+    "first_seen": "2026-12-11T22:59:21.035951+00:00",
+    "title": "8-K - First Breach, Inc. (0001892704) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "d58e347eaa3fc8c9890cde80e0b03e095cbef9334d9862bc888b456a4c735599": {
+    "first_seen": "2026-12-11T22:59:21.035968+00:00",
+    "title": "8-K - Everli Global Holdings Inc. (0002016221) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "3f0e3e962b4eec6d97779bf2fd1181a73777f4c98503ef5361e82484bd42183c": {
+    "first_seen": "2026-12-11T22:59:21.134359+00:00",
+    "title": "8-K - MAIA Biotechnology, Inc. (0001878313) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "a00a639fbe6993ea29314a159dbe8f40391efbd584ee3fcfcaa7f00b5d7b709f": {
+    "first_seen": "2026-12-11T22:59:21.314826+00:00",
+    "title": "8-K - Celularity Inc (0001752828) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "c6c1058fd529442a4053ad8b32063fbaea828480bf678e065d1eb2b13b9cdc7c": {
+    "first_seen": "2026-12-11T22:59:21.314862+00:00",
+    "title": "8-K - Apimeds Pharmaceuticals US, Inc. (0001894525) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "59cded1f9ee550b653037f482b3fd01190090b7330da19c39d218a719b2ef786": {
+    "first_seen": "2026-12-11T22:59:21.414535+00:00",
+    "title": "8-K - AYTU BIOPHARMA, INC (0001385818) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "c86b9ba25df8b667275935e7bec5bfb92cc4feb2af0454a0e14bd358e9e2593c": {
+    "first_seen": "2026-12-11T22:59:21.414567+00:00",
+    "title": "8-K - Investar Holding Corp (0001602658) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "bc64392c755186328344b440d57f9dcc967f681f7799e272dea3d4b59d54ce40": {
+    "first_seen": "2026-12-11T22:59:21.414586+00:00",
+    "title": "8-K - WELLTOWER INC. (0000766704) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "0cfd6a89ed79d9da0c8b43e3ad5cc0365a0620958adf0395ff6a2f2ed71cc9eb": {
+    "first_seen": "2026-12-11T22:59:21.414602+00:00",
+    "title": "8-K - First Watch Restaurant Group, Inc. (0001789940) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "0e08efa6bbc7dd084f2cbdb3d5f810c21aaf5f1ea291eb24b828cf3f017abac6": {
+    "first_seen": "2026-12-11T22:59:21.414616+00:00",
+    "title": "8-K - PRINCIPAL FINANCIAL GROUP INC (0001126328) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "38cb3636f24f72e38be0884374dc1ecc5f99251abd3698141a3fafd336b58926": {
+    "first_seen": "2026-12-11T22:59:21.414652+00:00",
+    "title": "8-K - Parabolic Technologies, Inc. (0001826011) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "5eedb77790f7e88c0d81b2972512f10e75e2e242cbd5c9722debfdea4e2f4455": {
+    "first_seen": "2026-12-11T22:59:21.520176+00:00",
+    "title": "8-K - My Size, Inc. (0001211805) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "cf56bca639b01c42d130c76f2af25618156d87cc0a26efb3d80d44c67a838a82": {
+    "first_seen": "2026-12-11T22:59:21.520210+00:00",
+    "title": "8-K - Baldwin Insurance Group, Inc. (0001781755) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "20857afbf95a0c80f6d597f480351f1137d92cd35db1d7432240fa3b983e44c5": {
+    "first_seen": "2026-12-11T22:59:21.520228+00:00",
+    "title": "8-K - Actinium Pharmaceuticals, Inc. (0001388320) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "8f8894396b3a5e9171cdbc2cbb73900838bbadac636035a6ce326cb2ce383282": {
+    "first_seen": "2026-12-11T22:59:21.520243+00:00",
+    "title": "8-K - GalaxyEdge Acquisition Corp (0002091484) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "4648dfc38fc82c61caf9096afce25ff1d4055f324261c9cbbc978c4d3ebc3ec7": {
+    "first_seen": "2026-12-11T22:59:21.620849+00:00",
+    "title": "8-K - Kairos Pharma, LTD. (0001962011) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "44b53fb102b9686b2da849e796339ae0efa83a3ee522a37ea83e9fd88412fe97": {
+    "first_seen": "2026-12-11T22:59:21.620880+00:00",
+    "title": "8-K - BLUEFLARE, INC. (0001602409) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "a8e52e68dfa45c08f2b260e23c593ee6a9367ece80ad79df60deb805d512083f": {
+    "first_seen": "2026-12-11T22:59:21.620898+00:00",
+    "title": "8-K - Vivid Seats Inc. (0001856031) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "1eb7d49d7a8cf61c0b9d929de37635bf4fd7e091bce8e1ce4cd1fbf01babd8e1": {
+    "first_seen": "2026-12-11T22:59:21.620911+00:00",
+    "title": "8-K - Lument Finance Trust, Inc. (0001547546) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "25e06412de7d773d8ff83e54f708c6928461102c10434cfb0f440286311824e2": {
+    "first_seen": "2026-12-11T22:59:21.620924+00:00",
+    "title": "8-K - Dime Commercial Bancshares, Inc. /NY/ (0000846617) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "bda4a39e077ad5fb02ef52559b45c807418c6c590abfa699f54bdae233031bf9": {
+    "first_seen": "2026-12-11T22:59:21.620937+00:00",
+    "title": "8-K - WhiteHawk Minerals Corp. (0001921603) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "03a04c3946bcaf1e763fc860d1c13f59e7695e799964fa88049f8d791cc57de2": {
+    "first_seen": "2026-12-11T22:59:21.779052+00:00",
+    "title": "8-K - UNITED FIRE GROUP INC (0000101199) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "1e8ed267093031b2622d85aa9b2e5d932e78c98a43470785af4998b29cf77082": {
+    "first_seen": "2026-12-11T22:59:21.779084+00:00",
+    "title": "8-K - Fulcrum Therapeutics, Inc. (0001680581) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "8d6661e54588f8d580c29834521a7d4570ea83d0fc0d2d205957f13ea2af9ea6": {
+    "first_seen": "2026-12-11T22:59:21.779102+00:00",
+    "title": "8-K - Nuburu, Inc. (0001814215) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "b4cddcb723d17b1ee332e081bab00baac663c7ff4f42528b44c6bc2e5b6ea4df": {
+    "first_seen": "2026-12-11T22:59:21.779117+00:00",
+    "title": "8-K - Elauwit Connection, Inc. (0002063863) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "b75af0b458438cc5d8dcc4a2938be176c2ba23d6717b2fb2bf9315c8f84ccfd4": {
+    "first_seen": "2026-12-11T22:59:21.779130+00:00",
+    "title": "8-K - Decoy Therapeutics Inc. (0001615219) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "8c075cb2c9a4d6cb2abf2e8b3a942fe27c4d641179d6427034b99cff3384560b": {
+    "first_seen": "2026-12-11T22:59:21.882412+00:00",
+    "title": "8-K - GridAI Power Corp. (0001604191) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "3495aa007cb32d3e3a267bbf8364edd1558188204c782d5ce84b034f60fb335d": {
+    "first_seen": "2026-12-11T22:59:21.882442+00:00",
+    "title": "8-K - Palladyne AI Corp. (0001826681) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "0acc96d6ab1eb4a4ed84e34a13a5b1c07598f1776af03f026c7ea5633c35d664": {
+    "first_seen": "2026-12-11T22:59:21.882461+00:00",
+    "title": "8-K - NORTH EUROPEAN OIL ROYALTY TRUST (0000072633) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "7f1b5836ce090e705cde1a4968747d3b339189030772db0fc2fe728e2c01fc79": {
+    "first_seen": "2026-12-11T22:59:21.882475+00:00",
+    "title": "8-K - CIRCLE8 GROUP INC (0001605888) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "ce2523b55c63fb0b6866d68bafad059041a2a0520af74ff4b7ff2fbaf1e908ae": {
+    "first_seen": "2026-12-11T22:59:21.882490+00:00",
+    "title": "8-K - RxSight, Inc. (0001111485) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "449d3bdd1027e61d8362baba2b0573a1a2b0a68d704b753fa9aa5ec59c12d3e6": {
+    "first_seen": "2026-12-11T22:59:21.882503+00:00",
+    "title": "8-K - NATIONAL BEVERAGE CORP (0000069891) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "81c9513b97be936212e05dd7a24702681d560735195e763e27063e86f5a51a05": {
+    "first_seen": "2026-12-11T22:59:21.882516+00:00",
+    "title": "8-K - FuboTV Inc. (0001484769) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "34c2723d019ca2d3024d13f58ae8e461e1564876215d8ab531a54b7bc16a5cc2": {
+    "first_seen": "2026-12-11T22:59:21.882528+00:00",
+    "title": "8-K - OLENOX INDUSTRIES INC. (0001023994) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "2c1737c16b1e92a35ecac54a214576f0513b29cdca57fa9c4ea01745fb1e93ed": {
+    "first_seen": "2026-12-11T22:59:21.882541+00:00",
+    "title": "8-K - ChronoScale Holdings Corp (0001549084) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "bc092d81f01219dfae4c35f07babe191b86d2c3a56c440fef036970ecd6607c5": {
+    "first_seen": "2026-12-11T22:59:21.996092+00:00",
+    "title": "8-K - ENTERPRISE PRODUCTS PARTNERS L.P. (0001061219) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "5566365a08dd07a9f113b448b7db879ff42f020f3fa3e550377cee3688a3cab1": {
+    "first_seen": "2026-12-11T22:59:21.996122+00:00",
+    "title": "8-K - PRINCIPAL FINANCIAL GROUP INC (0001126328) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "7e74d92c471be652f404a065823778b88e62987f87b590a5359f02208b7147cd": {
+    "first_seen": "2026-12-11T22:59:21.996141+00:00",
+    "title": "8-K - Blink Energy Co. (0001429764) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "c5459567601bcb755f2b313c3ef3983fb553bf149d333ee3b766958e0a440c92": {
+    "first_seen": "2026-12-11T22:59:21.996156+00:00",
+    "title": "8-K - PetVivo Holdings, Inc. (0001512922) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "fb0885cecbd7a9395ffdfe3ca816f5c1e9fa7360de30943a152a764acfd5ff51": {
+    "first_seen": "2026-12-11T22:59:21.996171+00:00",
+    "title": "8-K - FTC Solar, Inc. (0001828161) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "d01f2bee3c4e1a0d5871f2806e7fe1e00dd69d76effc7bf06ac4c42390a17d71": {
+    "first_seen": "2026-12-11T22:59:22.088144+00:00",
+    "title": "8-K - SmartRent, Inc. (0001837014) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "d2e7f1527f15ebc0f52ea33f93bb2a3dc31c7df6982f620639001a0c2ea9037d": {
+    "first_seen": "2026-12-11T22:59:22.243673+00:00",
+    "title": "8-K - TPG Twin Brook Capital Income Fund (0001913724) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "a2f81bce654564062cba9592d2e265ce3c6dee90135919446c8c2e2f215ac888": {
+    "first_seen": "2026-12-11T22:59:22.243704+00:00",
+    "title": "8-K - A.K.A. BRANDS HOLDING CORP. (0001865107) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "4ff4d088a7c60f01affa7144f6734cd066c1018307d8feea34b92b2fcdb86f90": {
+    "first_seen": "2026-12-11T22:59:22.243727+00:00",
+    "title": "8-K - Solid Power, Inc. (0001844862) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "10b72e33b7b504c1793495f05a6067a6fe3d398a758d3f3b816a1552c60204fb": {
+    "first_seen": "2026-12-11T22:59:22.243740+00:00",
+    "title": "8-K - Greenland Mines Ltd (0001907223) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "bf487d0ca328f7bb8bcadeab4ff772d5d2a46cfb55227f48095b9ff89c551c14": {
+    "first_seen": "2026-12-11T22:59:22.337750+00:00",
+    "title": "8-K - CareCloud, Inc. (0001582982) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "401e8e308eecb8a26ff19772bd8cda5021edd627e40fac11b92e379837a31984": {
+    "first_seen": "2026-12-11T22:59:22.443557+00:00",
+    "title": "8-K - Jasper Therapeutics, Inc. (0001788028) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "1b0678df42d7b2039c6108126f59be62c62f0da447ce54fdc32c067e4a0c03be": {
+    "first_seen": "2026-12-11T22:59:22.443588+00:00",
+    "title": "8-K - CareTrust REIT, Inc. (0001590717) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "057774299d36af60c9f1ee06dc244b10c7a8dd157bb6ab4aa2968d339c2824e8": {
+    "first_seen": "2026-12-11T22:59:22.443606+00:00",
+    "title": "6-K - Santacruz Silver Mining Ltd. (0001548536) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "251d74af1db8334474aa1d4e651fec35f5cb94e370971fffd5f08ee83d8e1d97": {
+    "first_seen": "2026-12-11T22:59:22.443623+00:00",
+    "title": "6-K - BARRICK MINING CORP (0000756894) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "74c11c36a88f27a9c30db8c69970ad550feb5c0e951e5eb5e7bc500b48d53459": {
+    "first_seen": "2026-12-11T22:59:22.443661+00:00",
+    "title": "6-K - TRANSALTA CORP (0001144800) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "63208f841b9c8f80c916a1e09520cd37a6ff0e29cb589a3249e83ea51b87cd17": {
+    "first_seen": "2026-12-11T22:59:22.443676+00:00",
+    "title": "6-K - TryHard Holdings Ltd (0002044241) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "f52707186a98a86acf6b63586e0da80c08cbf7b9b3cf033cb3329c0a0ff77d60": {
+    "first_seen": "2026-12-11T22:59:22.443689+00:00",
+    "title": "6-K - Hongli Group Inc. (0001855557) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "000d52ec77cbe0a1d91caedde43850429d1274ed8bfa11d90f00301d5843a7de": {
+    "first_seen": "2026-12-11T22:59:22.443702+00:00",
+    "title": "6-K - Everbright Digital Holding Ltd. (0002024876) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "2caf1fe0194b61ba58c9c8f56f90d62e6860c99335967e9840a27d6d96e24022": {
+    "first_seen": "2026-12-11T22:59:22.443714+00:00",
+    "title": "6-K - Youxin Technology Ltd (0001964946) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "2e3a692c6ce8bc934a6b55f52665f11ac797bbb25ad97a945823107c1cdf2e0e": {
+    "first_seen": "2026-12-11T22:59:22.443729+00:00",
+    "title": "6-K - J-Star Holding Co., Ltd. (0001875016) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "ef07102dad321693e94d9eedd3a75f6541f9b85f023f01f7036459a469c54e19": {
+    "first_seen": "2026-12-11T22:59:22.443748+00:00",
+    "title": "6-K - Indonesia Energy Corp Ltd (0001757840) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "e5273e49c335ec57410af8e17460b2d1b49f7424e03be2cb8823b20adf6759cb": {
+    "first_seen": "2026-12-11T22:59:22.443763+00:00",
+    "title": "6-K - Critical Metals Corp. (0001951089) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "d380d2eef6dfab6a6a26b7a3b4b1b93e815b069b0acf615764a135b3eb933dc2": {
+    "first_seen": "2026-12-11T22:59:22.443776+00:00",
+    "title": "6-K - SaverOne 2014 Ltd. (0001894693) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "21bdae623df6b83dcba9fa52862508dcde55559078127c9a76fee6aa5cbe6376": {
+    "first_seen": "2026-12-11T22:59:22.443791+00:00",
+    "title": "6-K - Guardforce AI Co., Ltd. (0001804469) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "180e099be2f32a1592b110dcea3fc05a9d7e8e2ab931abc25af0626471a20be4": {
+    "first_seen": "2026-12-11T22:59:22.443806+00:00",
+    "title": "6-K - Goldgroup Mining Inc. (0001515964) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "443cb273023411e4fd8cc6b320ad88f2d0ed343f854bd27780a288e37809794e": {
+    "first_seen": "2026-12-11T22:59:22.443820+00:00",
+    "title": "6-K - WISeQey Corp. (0001738699) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "e5025a8369309a5ac318b963c1fe69cc17b8f917420c2fd251ec8a8e5c927bc3": {
+    "first_seen": "2026-12-11T22:59:22.443835+00:00",
+    "title": "6-K - SEALSQ Corp (0001951222) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "7d0b5d74d541318ce0c607b4d9d365a0a3a997f9c70ac014cbc4b4eb481b4ce7": {
+    "first_seen": "2026-12-11T22:59:22.443847+00:00",
+    "title": "6-K - Brightstar Lottery PLC (0001619762) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "049e50c57d25702cf258960fbfca5da8f8f66cacdb8a01121816186d77527875": {
+    "first_seen": "2026-12-11T22:59:22.443860+00:00",
+    "title": "6-K - SANGRIX INC. (0001735556) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "4c259776f2cb6269e4b5d04f8681da9e115d8359d9ab04987f2513f8dc38f706": {
+    "first_seen": "2026-12-11T22:59:22.443873+00:00",
+    "title": "6-K - Blue Gold Ltd (0002019435) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "fcb16bc3510e6b50625728aa13155fd138f0cd3d804cafa621aa9970b341f0a3": {
+    "first_seen": "2026-12-11T22:59:22.443886+00:00",
+    "title": "6-K - Kaixin Holdings (0001713539) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "102657f9fec3dbae39e0371586f523c7540e3b8908b40fe02d4b1eb7b69aec17": {
+    "first_seen": "2026-12-11T22:59:22.443900+00:00",
+    "title": "6-K/A - 51Talk Online Education Group (0001659494) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "5f54e892372f362485706c8f819f458163390ea5a980028aa7201b380a6eb634": {
+    "first_seen": "2026-12-11T22:59:22.443914+00:00",
+    "title": "6-K - Forcendra Holding Ltd (0001951294) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "42de014192d5ef2933e56064f6e944b8edfb253a0ee2815078ad168e2accf05d": {
+    "first_seen": "2026-12-11T22:59:22.443927+00:00",
+    "title": "6-K - ZenaTech, Inc. (0001997403) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "ba7f4f8192ab3868a01510d2eefb75d15b89141ceecc54e93024781a25c17e77": {
+    "first_seen": "2026-12-11T22:59:22.443940+00:00",
+    "title": "6-K - Glass House Brands Inc. (0001848731) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "64e17ef901ca3d7aa0c6f004752bd031a3606ae444bfaa433f4a5e990e83cbe3": {
+    "first_seen": "2026-12-11T22:59:22.443953+00:00",
+    "title": "6-K - IceCure Medical Ltd. (0001584371) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "b1a99e8d11c20b50c7206d3cbae424a06c1a0a5f24ff30c0c0a46e96f1d3c88d": {
+    "first_seen": "2026-12-11T22:59:22.443967+00:00",
+    "title": "6-K - Paranovus Entertainment Technology Ltd. (0001751876) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "eaf76f3d977290e940c3f9bcbd48238579c5610acacc349eef2e808ee26de283": {
+    "first_seen": "2026-12-11T22:59:22.443981+00:00",
+    "title": "6-K - StealthGas Inc. (0001328919) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "c35cf2cece7a2e692412696207662d6b4a1aa7cea3797bc233379cc44fd6dd0e": {
+    "first_seen": "2026-12-11T22:59:22.443994+00:00",
+    "title": "6-K - Leishen Energy Holding Co., Ltd. (0001985139) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "e8bbae847626c00c9bc127cef78bfed8c4bdfb19f83926bd2a69de10b10d49d8": {
+    "first_seen": "2026-12-11T22:59:22.444007+00:00",
+    "title": "6-K - ICZOOM Group Inc. (0001854572) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "2279fffd942c12145ccfd511eb6f00e02bfe83e3bb495d911424358c9fd716c4": {
+    "first_seen": "2026-12-11T22:59:22.444021+00:00",
+    "title": "6-K - newcleo plc (0002131813) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "da6d6b40f7f58be8b384b124be4f83b629ba4bf71afd3471bc9b17bc7f7a75f6": {
+    "first_seen": "2026-12-11T22:59:22.444034+00:00",
+    "title": "6-K - Banco Santander (Brasil) S.A. (0001471055) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "b27328fcb6ce20521d5ac5951f71e79d3fb718cad30e322ad3a3361ed76ebe83": {
+    "first_seen": "2026-12-11T22:59:22.444048+00:00",
+    "title": "6-K - Evaxion A/S (0001828253) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "75abb899e342cae9042a6d0f3c5b0fc125623ab54bb6dd61e68a51b64e47f4b4": {
+    "first_seen": "2026-12-11T22:59:22.444061+00:00",
+    "title": "6-K - GIBO HOLDINGS Ltd (0002034520) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "db92460704c253f3a112fc51ef54599a66567c32b4890b6221b80a26eb0ca70e": {
+    "first_seen": "2026-12-11T22:59:22.444075+00:00",
+    "title": "6-K - WISeSat.Space Holdings Corp. (0002101411) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "ab594df17985afba854c5cae077a8c6b713f20b254d19256fa5be3a634926db1": {
+    "first_seen": "2026-12-11T22:59:22.444088+00:00",
+    "title": "6-K - IQM Quantum Computers Oyj (0002113060) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "5f04988ccaebe37ed7942fe842eecf4e7e48617a6acdb4084d329249b03a83c1": {
+    "first_seen": "2026-12-11T22:59:22.444100+00:00",
+    "title": "6-K - Nexera Technologies Ltd (0001885408) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "feb11734422ae5bfa605e1d77086168fab49041a99aa03f6e021eeab818b47ea": {
+    "first_seen": "2026-12-11T22:59:22.444112+00:00",
+    "title": "6-K - Kanzhun Ltd (0001842827) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "30c9cff9d471ad8fac82fa961cf6a5ab08ee9caabdcb75a4e04412dad48c34db": {
+    "first_seen": "2026-12-11T22:59:22.444125+00:00",
+    "title": "6-K - GrowHub Ltd (0002024114) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "575db716cab92c01426cd70006a642528380fa776326cae1d53b9097e3972a41": {
+    "first_seen": "2026-12-11T22:59:22.444138+00:00",
+    "title": "6-K/A - Quantum Biopharma Ltd. (0001771885) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "dcfb471994cadd6bac65da57da1b7eccd6a2a939fbcbcd29046cb95ba592a2c8": {
+    "first_seen": "2026-12-11T22:59:22.444151+00:00",
+    "title": "6-K - Vizsla Silver Corp. (0001796073) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "050ed356cc73917d591b7245d1450e973eba06310cf4a127e8e219ee40136b0b": {
+    "first_seen": "2026-12-11T22:59:22.444164+00:00",
+    "title": "6-K - HSBC HOLDINGS PLC (0001089113) (Filer)",
+    "publisher": "SEC.gov"
+  },
+  "fee720e6f9a790ac60ed4b0454e54f1a2c3f398d48026f7f710fa3b550ef5fdd": {
+    "first_seen": "2026-12-11T22:59:22.444178+00:00",
+    "title": "GalaxyEdge Amends $350M Rongcheng Group Merger Agreement | GLED SEC Filing - Form 425 - StockTitan",
+    "publisher": "StockTitan"
+  },
+  "7c08d13c747efec43b3f53022fb15193298fbf68dcca0377c55e30e0b0919093": {
+    "first_seen": "2026-12-11T22:59:22.813092+00:00",
+    "title": "CHRN sets up a 200,000-share Series D preferred offering at $1,000... - Quantisnow",
+    "publisher": "Quantisnow"
+  },
+  "ed9589aa08ff2d3eecd1e7aa77f3af55a08153a6e142f06f7004b8f5c1825959": {
+    "first_seen": "2026-12-11T22:59:22.813136+00:00",
+    "title": "Decoy Therapeutics Sets Up to $1.104M At-the-Market Offering - StockTitan",
+    "publisher": "StockTitan"
+  },
+  "294b2be60e7957a13dc474b9cc61136885e96eac15fad0790257a3b26d04bc89": {
+    "first_seen": "2026-12-11T22:59:22.813161+00:00",
+    "title": "Global Partners (GLP) insider Global GP bought 2,500 shares for $99.2K at $39.69 - Quantisnow",
+    "publisher": "Quantisnow"
+  },
+  "6b379f9027454611aee990cd53faf6b1add156f6b4a55b73379e9ff5506d6fbe": {
+    "first_seen": "2026-12-11T22:59:22.813180+00:00",
+    "title": "WhiteHawk Minerals (WHK): Credit and note agreements amended to allow more commodity hedging - Quantisnow",
+    "publisher": "Quantisnow"
+  },
+  "f75e780a7e0ebd60c8bb684c8882e64b67f89aba51b86379db1ce8a6be7caaa8": {
+    "first_seen": "2026-12-11T22:59:22.813199+00:00",
+    "title": "EPD: Enterprise Products Partners L.P. filed SEC Form 8-K: Other Events, Financial Statements and Exhibits - Quantisnow",
+    "publisher": "Quantisnow"
+  },
+  "abd9de0a164f9146bc00f3ff87cfd520a808498d709813ceeb8a1b7c3b341d35": {
+    "first_seen": "2026-12-11T22:59:22.813220+00:00",
+    "title": "BioMarin’s Pompe Therapy Wins FDA Approval for Adolescents 12 and Older - Securities.io",
+    "publisher": "Securities.io"
+  },
+  "593d27be01181b54c03119f5443f782a57f0520a883dba3a4baf6855b2fd0e24": {
+    "first_seen": "2026-12-11T22:59:23.331857+00:00",
+    "title": "Arxis Announces Full Exercise of Underwriters' Option to Purchase Additional Shares - TradingView",
+    "publisher": "TradingView"
+  },
+  "6a82811f795af01ff5d5247dee3c48312de75fdb748c9589565e97341332470d": {
+    "first_seen": "2026-12-11T22:59:23.331898+00:00",
+    "title": "NTSK: Lightspeed entity proposes sale of 4,629 Netskope shares - Quantisnow",
+    "publisher": "Quantisnow"
+  },
+  "395cedbae620307337c6762c7f4ee90e88dda319bc11a49fc91001effb707bb1": {
+    "first_seen": "2026-12-11T22:59:23.693594+00:00",
+    "title": "Brand Engagement Network Director Proposes Sale of 4,000 Shares | BNAI SEC Filing - Form 144 - StockTitan",
+    "publisher": "StockTitan"
+  },
+  "13cc25c801ec04c0789f505e361c5944ca87d306d2704b15805d98d33e9d6d87": {
+    "first_seen": "2026-12-11T22:59:24.129756+00:00",
+    "title": "Shopify Officer Jessica Hertz Proposes Sale of 10,000 Shares | SHOP SEC Filing - Form 144 - StockTitan",
+    "publisher": "StockTitan"
+  },
+  "7458b18a7c79071c2f481a4699d0727d308eb9c4a8cf5bb2c04319730c9e8ff2": {
+    "first_seen": "2026-12-11T22:59:25.026419+00:00",
+    "title": "BioAtla CFO Vasquez Has 71 Shares Withheld for Taxes - StockTitan",
+    "publisher": "StockTitan"
+  },
+  "63146d5cae905674678df6028bd265ce21de35cff13edbd7924ea488cc1a3ebd": {
+    "first_seen": "2026-12-11T22:59:25.026464+00:00",
+    "title": "Compass Minerals’ KM&T Proposes Sale of 2,177,559 Shares | CMP SEC Filing - Form 144/A - StockTitan",
+    "publisher": "StockTitan"
+  },
+  "5ec3cdd0b438c2a92983add588c0474e85694c299e822437143bc580015211bc": {
+    "first_seen": "2026-12-11T22:59:25.429991+00:00",
+    "title": "BioAtla CEO Short Has 259 Shares Withheld for Taxes - StockTitan",
+    "publisher": "StockTitan"
+  },
+  "0e9428623aa06e44a6be3906c2aafa0f3f78135e9c5a4fb2f9fb3877f420e722": {
+    "first_seen": "2026-12-11T22:59:25.430030+00:00",
+    "title": "Treeline Biosciences Seeks Resale of Up to 39.65M Shares | LAB SEC Filing - Form POS AM - StockTitan",
+    "publisher": "StockTitan"
+  },
+  "60293ea8dd75fe481e2d7722240336527f461cd23a50b0ac3eda0d8c06299899": {
+    "first_seen": "2026-12-11T22:59:25.430053+00:00",
+    "title": "Welltower Signs Stock Offering Deal for Up to $7.5B - StockTitan",
+    "publisher": "StockTitan"
   }
 }

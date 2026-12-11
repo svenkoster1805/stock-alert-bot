@@ -12488,5 +12488,21 @@
       "risk_nl": "Controleer details in de originele bron.",
       "invalidation_nl": "Geen tweede review beschikbaar."
     }
+  },
+  {
+    "time": "2026-12-11T22:59:27.390362+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Everli Global Holdings Inc. (0002016221) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Everli Global Holdings heeft een formele 8-K melding ingediend bij de SEC betreffende een materiële definitieve overeenkomst en financiële verplichtingen. Er zijn in de samenvatting geen concrete bedragen, waarderingen of definitieve transactievoorwaarden bekendgemaakt.",
+      "why_nl": "Materiële overeenkomsten en uitgiften van aandelen kunnen potentieel de kapitaalstructuur en bedrijfswaarde van het fonds beïnvloeden. Dit vereist echter extra economische details om de netto-impact te kunnen berekenen.",
+      "risk_nl": "Het ontbreken van specifieke contractwaarden en de aard van de ongeregistreerde aandelenverkoop vormen een aanzienlijk verwwatering- en waarderingsrisico. Zonder volledige openbaarmaking blijft de financiële impact onzeker.",
+      "invalidation_nl": "Zolang de exacte contractvoorwaarden, financiële omvang en goedkeuringen ontbreken, ontbreekt de feitelijke basis voor een gefundeerde trade.",
+      "is_already_priced": false,
+      "notes": "Alleen basisfictie uit de SEC-filing verstrekt; verdere documentatie is noodzakelijk."
+    }
   }
 ]

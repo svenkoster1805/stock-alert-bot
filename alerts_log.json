@@ -19859,5 +19859,30 @@
       "risk_nl": "Controleer details in de originele bron.",
       "invalidation_nl": "Geen tweede review beschikbaar."
     }
+  },
+  {
+    "time": "2026-12-11T22:59:27.722758+00:00",
+    "symbol": "FILER",
+    "company": "Everli Global Holdings Inc. (0002016221) (Filer)",
+    "event_key": "4f4b1e95ef981bed27653c7c3eb9273d9c2d9e72fdccfaf64278c8407a051481",
+    "event_family": "M_AND_A",
+    "title": "8-K - Everli Global Holdings Inc. (0002016221) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026129013/0001213900-26-129013-index.htm",
+    "news_age_minutes": 30,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 11,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Everli Global Holdings heeft een formele 8-K melding ingediend bij de SEC betreffende een materiële definitieve overeenkomst en financiële verplichtingen. Er zijn in de samenvatting geen concrete bedragen, waarderingen of definitieve transactievoorwaarden bekendgemaakt.",
+      "why_nl": "Materiële overeenkomsten en uitgiften van aandelen kunnen potentieel de kapitaalstructuur en bedrijfswaarde van het fonds beïnvloeden. Dit vereist echter extra economische details om de netto-impact te kunnen berekenen.",
+      "risk_nl": "Het ontbreken van specifieke contractwaarden en de aard van de ongeregistreerde aandelenverkoop vormen een aanzienlijk verwwatering- en waarderingsrisico. Zonder volledige openbaarmaking blijft de financiële impact onzeker.",
+      "invalidation_nl": "Zolang de exacte contractvoorwaarden, financiële omvang en goedkeuringen ontbreken, ontbreekt de feitelijke basis voor een gefundeerde trade.",
+      "is_already_priced": false,
+      "notes": "Alleen basisfictie uit de SEC-filing verstrekt; verdere documentatie is noodzakelijk."
+    }
   }
 ]
