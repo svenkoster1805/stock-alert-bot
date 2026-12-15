@@ -12504,5 +12504,21 @@
       "is_already_priced": false,
       "notes": "Alleen basisfictie uit de SEC-filing verstrekt; verdere documentatie is noodzakelijk."
     }
+  },
+  {
+    "time": "2026-12-15T00:51:51.391789+00:00",
+    "symbol": "FILER",
+    "title": "8-K - FullPAC, Inc. (0002076148) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "FullPAC heeft op 14 december 2026 een 8-K formulier ingediend bij de SEC betreffende de beëindiging van een materiële definitieve overeenkomst (Item 1.02).",
+      "why_nl": "Het beëindigen van een materieel contract kan een significante impact hebben op de operationele en financiële structuur van het bedrijf.",
+      "risk_nl": "De specifieke reden voor de beëindiging, de identiteit van de tegenpartij en mogelijke financiële gevolgen ontbreken in de samenvatting.",
+      "invalidation_nl": "Zonder de volledige inhoud van het 8-K rapport of details over de financiële impact is er onvoldoende onderbouwing voor een trade.",
+      "is_already_priced": false,
+      "notes": "Nadere bestudering van de SEC-filing is vereist om de context van de contractbreuk te achterhalen."
+    }
   }
 ]

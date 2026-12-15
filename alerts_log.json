@@ -19884,5 +19884,30 @@
       "is_already_priced": false,
       "notes": "Alleen basisfictie uit de SEC-filing verstrekt; verdere documentatie is noodzakelijk."
     }
+  },
+  {
+    "time": "2026-12-15T00:51:51.743515+00:00",
+    "symbol": "FILER",
+    "company": "FullPAC, Inc. (0002076148) (Filer)",
+    "event_key": "bc97fdfa9f7343353c201b8003f3bad4fcd2793f2e227aa203f87f65dd5fbbac",
+    "event_family": "M_AND_A",
+    "title": "8-K - FullPAC, Inc. (0002076148) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/2076148/000149315226056703/0001493152-26-056703-index.htm",
+    "news_age_minutes": 3,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "FullPAC heeft op 14 december 2026 een 8-K formulier ingediend bij de SEC betreffende de beëindiging van een materiële definitieve overeenkomst (Item 1.02).",
+      "why_nl": "Het beëindigen van een materieel contract kan een significante impact hebben op de operationele en financiële structuur van het bedrijf.",
+      "risk_nl": "De specifieke reden voor de beëindiging, de identiteit van de tegenpartij en mogelijke financiële gevolgen ontbreken in de samenvatting.",
+      "invalidation_nl": "Zonder de volledige inhoud van het 8-K rapport of details over de financiële impact is er onvoldoende onderbouwing voor een trade.",
+      "is_already_priced": false,
+      "notes": "Nadere bestudering van de SEC-filing is vereist om de context van de contractbreuk te achterhalen."
+    }
   }
 ]
