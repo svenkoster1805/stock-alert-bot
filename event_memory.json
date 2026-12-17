@@ -4918,5 +4918,11 @@
     "symbol": "FILER",
     "title": "8-K - FullPAC, Inc. (0002076148) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "d949dd35e1f79961809afb0a9d53bc32cb5b302cef6d4621684569956b8008e4": {
+    "first_alert_at": "2026-12-17T12:34:22.957784+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Climb Bio, Inc. (0001768446) (Filer)",
+    "event_family": "M_AND_A"
   }
 }

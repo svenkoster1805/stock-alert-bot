@@ -19909,5 +19909,30 @@
       "is_already_priced": false,
       "notes": "Nadere bestudering van de SEC-filing is vereist om de context van de contractbreuk te achterhalen."
     }
+  },
+  {
+    "time": "2026-12-17T12:34:25.814104+00:00",
+    "symbol": "FILER",
+    "company": "Climb Bio, Inc. (0001768446) (Filer)",
+    "event_key": "d949dd35e1f79961809afb0a9d53bc32cb5b302cef6d4621684569956b8008e4",
+    "event_family": "M_AND_A",
+    "title": "8-K - Climb Bio, Inc. (0001768446) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526500304/0001193125-26-500304-index.htm",
+    "news_age_minutes": 3,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Climb Bio heeft op 17 december 2026 een Form 8-K ingediend bij de SEC betreffende de aangaande van een materieel definitief akkoord onder Item 1.01. Verdere financiële of operationele details zijn niet in de samenvatting vermeld.",
+      "why_nl": "Een materieel definitief akkoord kan duiden op een strategische overname of fusie, wat direct impact heeft op de waardering van het aandeel. Zonder contractwaarde of details is de economische impact nog niet te kwantificeren.",
+      "risk_nl": "De exacte voorwaarden, de tegenpartij en de financiële omvang van het akkoord ontbreken in de huidige brongegevens. Hierdoor bestaat het risico op verkeerde interpretatie van de materiele impact.",
+      "invalidation_nl": "Zolang de volledige contracttekst of specifieke voorwaarden ontbreken, is er onvoldoende onderbouwing voor een positie.",
+      "is_already_priced": false,
+      "notes": "Wacht op het vrijgeven van de volledige inhoud van het 8-K rapport voor details."
+    }
   }
 ]
