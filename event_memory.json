@@ -4972,5 +4972,17 @@
     "symbol": "FILER",
     "title": "8-K/A - Alzamend Neuro, Inc. (0001677077) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "bafe3afa3b95b6ad5e23cb23a615585c651221085f2b5445e2787891348ba779": {
+    "first_alert_at": "2026-12-18T12:09:48.197822+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Madison Air Solutions Corp (0002098430) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "164974ceaca8d90f24ddada417cfaf4d432fe7e2eb2c2ef8f80cc7e01b1f7d28": {
+    "first_alert_at": "2026-12-18T12:09:56.483298+00:00",
+    "symbol": "FILER",
+    "title": "8-K - SharonAI Holdings Inc. (0002068385) (Filer)",
+    "event_family": "M_AND_A"
   }
 }

@@ -20124,5 +20124,55 @@
       "risk_nl": "Controleer details in de originele bron.",
       "invalidation_nl": "Geen tweede review beschikbaar."
     }
+  },
+  {
+    "time": "2026-12-18T12:09:55.998572+00:00",
+    "symbol": "FILER",
+    "company": "Madison Air Solutions Corp (0002098430) (Filer)",
+    "event_key": "bafe3afa3b95b6ad5e23cb23a615585c651221085f2b5445e2787891348ba779",
+    "event_family": "M_AND_A",
+    "title": "8-K - Madison Air Solutions Corp (0002098430) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026080237/0001628280-26-080237-index.htm",
+    "news_age_minutes": 0,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Madison Air Solutions Corp heeft op 18 december 2026 een Form 8-K ingediend bij de SEC met betrekking tot een materiële definitieve overeenkomst en de voltooiing van een overname of verviging van activa. Ook zijn er financiële verplichtingen aangegaan en financiële overzichten toegevoegd.",
+      "why_nl": "De afronding van een overname en het aangaan van financiële verplichtingen kunnen de operationele omvang en balans van het bedrijf direct beïnvloeden. Dit kan op termijn materiële economische gevolgen hebben voor beleggers.",
+      "risk_nl": "De specifieke contractwaarden, overnamebedragen en gedetailleerde financiële voorwaarden zijn in de samenvatting van de bron niet vermeld. Hierdoor is de exacte impact op de aandeelwaarde nog niet te kwantificeren.",
+      "invalidation_nl": "Zolang de volledige contractdetails en financiële voorwaarden ontbreken, is er onvoldoende onderbouwing om op basis hiervan te handelen.",
+      "is_already_priced": false,
+      "notes": "Raadpleeg het volledige SEC-bronbestand voor de exacte inhoud van de artikelen."
+    }
+  },
+  {
+    "time": "2026-12-18T12:09:59.721765+00:00",
+    "symbol": "FILER",
+    "company": "SharonAI Holdings Inc. (0002068385) (Filer)",
+    "event_key": "164974ceaca8d90f24ddada417cfaf4d432fe7e2eb2c2ef8f80cc7e01b1f7d28",
+    "event_family": "M_AND_A",
+    "title": "8-K - SharonAI Holdings Inc. (0002068385) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/0001493152-26-057289-index.htm",
+    "news_age_minutes": 8,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "SharonAI Holdings Inc. heeft op 18 december 2026 een Form 8-K ingediend bij de SEC met betrekking tot Item 1.01 over het aangaan van een materiële definitieve overeenkomst.",
+      "why_nl": "Een materiële definitieve overeenkomst kan duiden op significante bedrijfsactiviteiten zoals fusies of overnames die de waarde van het aandeel kunnen beïnvloeden.",
+      "risk_nl": "De specifieke contractwaarde, financiële voorwaarden en details van de overeenkomst ontbreken in de huidige bron.",
+      "invalidation_nl": "Zolang de inhoud en de financiële omvang van de overeenkomst onbekend blijven, ontbreken de fundamentele gegevens om een trade te onderbouwen.",
+      "is_already_priced": false,
+      "notes": "Additionele SEC-documentatie is vereist om de economische impact te verifiëren."
+    }
   }
 ]

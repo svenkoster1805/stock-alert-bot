@@ -12654,5 +12654,37 @@
       "risk_nl": "Controleer details in de originele bron.",
       "invalidation_nl": "Geen tweede review beschikbaar."
     }
+  },
+  {
+    "time": "2026-12-18T12:09:55.514196+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Madison Air Solutions Corp (0002098430) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Madison Air Solutions Corp heeft op 18 december 2026 een Form 8-K ingediend bij de SEC met betrekking tot een materiële definitieve overeenkomst en de voltooiing van een overname of verviging van activa. Ook zijn er financiële verplichtingen aangegaan en financiële overzichten toegevoegd.",
+      "why_nl": "De afronding van een overname en het aangaan van financiële verplichtingen kunnen de operationele omvang en balans van het bedrijf direct beïnvloeden. Dit kan op termijn materiële economische gevolgen hebben voor beleggers.",
+      "risk_nl": "De specifieke contractwaarden, overnamebedragen en gedetailleerde financiële voorwaarden zijn in de samenvatting van de bron niet vermeld. Hierdoor is de exacte impact op de aandeelwaarde nog niet te kwantificeren.",
+      "invalidation_nl": "Zolang de volledige contractdetails en financiële voorwaarden ontbreken, is er onvoldoende onderbouwing om op basis hiervan te handelen.",
+      "is_already_priced": false,
+      "notes": "Raadpleeg het volledige SEC-bronbestand voor de exacte inhoud van de artikelen."
+    }
+  },
+  {
+    "time": "2026-12-18T12:09:59.144868+00:00",
+    "symbol": "FILER",
+    "title": "8-K - SharonAI Holdings Inc. (0002068385) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "SharonAI Holdings Inc. heeft op 18 december 2026 een Form 8-K ingediend bij de SEC met betrekking tot Item 1.01 over het aangaan van een materiële definitieve overeenkomst.",
+      "why_nl": "Een materiële definitieve overeenkomst kan duiden op significante bedrijfsactiviteiten zoals fusies of overnames die de waarde van het aandeel kunnen beïnvloeden.",
+      "risk_nl": "De specifieke contractwaarde, financiële voorwaarden en details van de overeenkomst ontbreken in de huidige bron.",
+      "invalidation_nl": "Zolang de inhoud en de financiële omvang van de overeenkomst onbekend blijven, ontbreken de fundamentele gegevens om een trade te onderbouwen.",
+      "is_already_priced": false,
+      "notes": "Additionele SEC-documentatie is vereist om de economische impact te verifiëren."
+    }
   }
 ]
