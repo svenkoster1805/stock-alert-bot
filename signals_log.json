@@ -12686,5 +12686,109 @@
       "is_already_priced": false,
       "notes": "Additionele SEC-documentatie is vereist om de economische impact te verifiëren."
     }
+  },
+  {
+    "time": "2026-12-18T21:18:47.895059+00:00",
+    "symbol": "FILER",
+    "title": "8-K - TPG Twin Brook Capital Income Fund (0001913724) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "TPG Twin Brook Capital Income Fund heeft op 18 december 2026 een formele 8-K melding gedaan bij de SEC betreffende een materiële definitieve overeenkomst en een directe financiële verplichting. Verdere inhoudelijke contractwaarden of voorwaarden zijn in deze samenvatting niet vermeld.",
+      "why_nl": "Het aangaan van materiële definitieve overeenkomsten en financiële verplichtingen kan de kapitaalstructuur en het winstpotentieel van het fonds direct beïnvloeden. Dit is economisch relevant voor beleggers zodra de specifieke voorwaarden bekend worden.",
+      "risk_nl": "De exacte contractwaarde, kosten en economische impact ontbreken volledig in de huidige brongegevens. Hierdoor is het onduidelijk wat de netto bijdrage aan de beleggingsportefeuille zal zijn.",
+      "invalidation_nl": "Zolang de concrete financiële voorwaarden en contractwaarden van de overeenkomst ontbreken, kan op basis van dit bericht geen economische waarde worden toegekend.",
+      "is_already_priced": false,
+      "notes": "Alleen harde SEC 8-K indieningsdata beschikbaar zonder details over de transactie."
+    }
+  },
+  {
+    "time": "2026-12-18T21:18:50.821053+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Protara Therapeutics, Inc. (0001359931) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Protara Therapeutics heeft op 18 december 2026 een Form 8-K ingediend bij de SEC betreffende het aangaan van een materiële definitieve overeenkomst. Verdere financiële of contractuele details ontbreken in de samenvatting.",
+      "why_nl": "Een materiële definitieve overeenkomst kan duiden op een strategische transactie of fusie, wat koersgevoelig is voor biotech-aandelen. Zonder details over de inhoud of waarde is de economische impact echter niet te kwantificeren.",
+      "risk_nl": "Het is onbekend wat de exacte voorwaarden, partners of financiële implicaties van de overeenkomst zijn. Dit brengt aanzienlijke uitvoerings- en waarderingsrisico's met zich mee.",
+      "invalidation_nl": "Zolang de concrete contractvoorwaarden en financiële waarde niet openbaar worden gemaakt, ontbreekt de feitelijke basis voor een gefundeerde trade.",
+      "is_already_priced": false,
+      "notes": "Alleen harde SEC-brongegevens gebruikt; afwachten op detail-update."
+    }
+  },
+  {
+    "time": "2026-12-18T21:18:55.866684+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Tilray Brands, Inc. (0001731348) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 9,
+      "summary_nl": "Tilray Brands heeft op 18 december 2026 een Form 8-K ingediend bij de SEC met betrekking tot Item 1.01 (Entry into a Material Definitive Agreement). Er zijn in de samenvatting van de bron geen specifieke contractwaarden of overnamevoorwaarden vermeld.",
+      "why_nl": "Een definitieve materiële overeenkomst kan een aanzienlijke operationele of strategische impact hebben op de onderneming. Dit type SEC-filing duidt op een formeel akkoord dat de toekomstige kasstromen of bedrijfsstructuur kan beïnvloeden.",
+      "risk_nl": "De exacte inhoud, financiële omvang en de voorwaarden van de overeenkomst ontbreken in de huidige brongegevens. Hierdoor is het onduidelijk of de deal economisch gunstig is voor beleggers.",
+      "invalidation_nl": "Zolang de volledige contractdetails en financiële voorwaarden niet openbaar worden gemaakt, blijft concrete economische waardering uit.",
+      "is_already_priced": false,
+      "notes": "Wachten op de publicatie van de volledige 8-K inhoud voor details over de overeenkomst."
+    }
+  },
+  {
+    "time": "2026-12-18T21:18:56.897785+00:00",
+    "symbol": "FILER",
+    "title": "8-K - WINTRUST FINANCIAL CORP (0001015328) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-18T21:18:57.995463+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Silence Therapeutics plc (0001479615) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-18T21:18:59.099525+00:00",
+    "symbol": "FILER",
+    "title": "8-K/A - Indaptus Therapeutics, Inc. (0001857044) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-18T21:19:00.159583+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Zoned Properties, Inc. (0001279620) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
   }
 ]

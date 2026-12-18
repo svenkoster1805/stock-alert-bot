@@ -4984,5 +4984,47 @@
     "symbol": "FILER",
     "title": "8-K - SharonAI Holdings Inc. (0002068385) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "6730f821788a84eb48731ea2520c031b559e5f344f39e25edb8e4845636a6c53": {
+    "first_alert_at": "2026-12-18T21:18:45.708757+00:00",
+    "symbol": "FILER",
+    "title": "8-K - TPG Twin Brook Capital Income Fund (0001913724) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "9dc149d3f0ea221ae4ef4e9736f83f17b515c3e4cfa944443be13be678bb5502": {
+    "first_alert_at": "2026-12-18T21:18:48.980158+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Protara Therapeutics, Inc. (0001359931) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "16698e418808b05c668baccc01347b812a45fdd7180753e0e6e2a0c65ded1203": {
+    "first_alert_at": "2026-12-18T21:18:51.951404+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Tilray Brands, Inc. (0001731348) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "7504aedda8ecd05980e9e2b7ec1d925a8fc2694007aa31681e80855191ba653e": {
+    "first_alert_at": "2026-12-18T21:18:56.897763+00:00",
+    "symbol": "FILER",
+    "title": "8-K - WINTRUST FINANCIAL CORP (0001015328) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "05805471aa16683a7e9ec636398020d5093ef682e5f8fbf713114cf91f3293e9": {
+    "first_alert_at": "2026-12-18T21:18:57.995443+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Silence Therapeutics plc (0001479615) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "292063ca2a39ffa4d63301643c1c516797322faabf53a74a99382ced7dc67cb2": {
+    "first_alert_at": "2026-12-18T21:18:59.099508+00:00",
+    "symbol": "FILER",
+    "title": "8-K/A - Indaptus Therapeutics, Inc. (0001857044) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "1b416b54dc3566f1c9f9ac9b43800fbb6e4853d9253ebf75ea83ed89ca078843": {
+    "first_alert_at": "2026-12-18T21:19:00.159562+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Zoned Properties, Inc. (0001279620) (Filer)",
+    "event_family": "M_AND_A"
   }
 }
