@@ -20341,5 +20341,126 @@
       "risk_nl": "Controleer details in de originele bron.",
       "invalidation_nl": "Geen tweede review beschikbaar."
     }
+  },
+  {
+    "time": "2026-12-21T14:30:58.374437+00:00",
+    "symbol": "FILER",
+    "company": "CHAMPIONS ONCOLOGY, INC. (0000771856) (Filer)",
+    "event_key": "80d8621486c7f42d957d6e03c8cfc59916dcc314373feacc48a567583ebd3df4",
+    "event_family": "M_AND_A",
+    "title": "8-K - CHAMPIONS ONCOLOGY, INC. (0000771856) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/0001628280-26-080560-index.htm",
+    "news_age_minutes": 14,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "AI-review tijdelijk niet beschikbaar.",
+      "why_nl": "De eerste melding is uitsluitend op bron en eventregels verstuurd.",
+      "risk_nl": "Controleer de originele bron zelf.",
+      "invalidation_nl": "Geen tweede review beschikbaar.",
+      "is_already_priced": false,
+      "notes": ""
+    }
+  },
+  {
+    "time": "2026-12-21T14:30:59.948285+00:00",
+    "symbol": "FILER",
+    "company": "AMGEN INC (0000318154) (Filer)",
+    "event_key": "7cb29dc0da27356e5a21c510c169cf89329d563870f2023fa1d8ddf3aa71340b",
+    "event_family": "M_AND_A",
+    "title": "8-K - AMGEN INC (0000318154) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/0001193125-26-504465-index.htm",
+    "news_age_minutes": 25,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "AI-review tijdelijk niet beschikbaar.",
+      "why_nl": "De eerste melding is uitsluitend op bron en eventregels verstuurd.",
+      "risk_nl": "Controleer de originele bron zelf.",
+      "invalidation_nl": "Geen tweede review beschikbaar.",
+      "is_already_priced": false,
+      "notes": ""
+    }
+  },
+  {
+    "time": "2026-12-21T14:31:01.624101+00:00",
+    "symbol": "FILER",
+    "company": "Sintx Technologies, Inc. (0001269026) (Filer)",
+    "event_key": "4240fdbf36cfe65771bb97c7b460d30f96e44d0543d87822959877c2f2d5fc1f",
+    "event_family": "M_AND_A",
+    "title": "8-K - Sintx Technologies, Inc. (0001269026) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226057586/0001493152-26-057586-index.htm",
+    "news_age_minutes": 30,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "AI-review tijdelijk niet beschikbaar.",
+      "why_nl": "De eerste melding is uitsluitend op bron en eventregels verstuurd.",
+      "risk_nl": "Controleer de originele bron zelf.",
+      "invalidation_nl": "Geen tweede review beschikbaar.",
+      "is_already_priced": false,
+      "notes": ""
+    }
+  },
+  {
+    "time": "2026-12-21T14:31:02.647594+00:00",
+    "symbol": "FILER",
+    "company": "BTCS Inc. (0001436229) (Filer)",
+    "event_key": "6ed997e941f9b9dac9ce42b3ab95f56456eafb4c230f97631d3454aa1295c6bd",
+    "event_family": "M_AND_A",
+    "title": "8-K - BTCS Inc. (0001436229) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226057585/0001493152-26-057585-index.htm",
+    "news_age_minutes": 30,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-21T14:31:03.551774+00:00",
+    "symbol": "FILER",
+    "company": "Jaguar Health, Inc. (0001585608) (Filer)",
+    "event_key": "2c7bf18f9369da7683af45623e1a37f383fa0aeae9b34d39d33ec1daff89e0be",
+    "event_family": "M_AND_A",
+    "title": "8-K - Jaguar Health, Inc. (0001585608) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526504459/0001193125-26-504459-index.htm",
+    "news_age_minutes": 30,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
   }
 ]

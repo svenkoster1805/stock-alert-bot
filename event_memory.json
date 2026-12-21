@@ -5026,5 +5026,35 @@
     "symbol": "FILER",
     "title": "8-K - Zoned Properties, Inc. (0001279620) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "80d8621486c7f42d957d6e03c8cfc59916dcc314373feacc48a567583ebd3df4": {
+    "first_alert_at": "2026-12-21T14:30:56.043092+00:00",
+    "symbol": "FILER",
+    "title": "8-K - CHAMPIONS ONCOLOGY, INC. (0000771856) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "7cb29dc0da27356e5a21c510c169cf89329d563870f2023fa1d8ddf3aa71340b": {
+    "first_alert_at": "2026-12-21T14:30:58.814839+00:00",
+    "symbol": "FILER",
+    "title": "8-K - AMGEN INC (0000318154) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "4240fdbf36cfe65771bb97c7b460d30f96e44d0543d87822959877c2f2d5fc1f": {
+    "first_alert_at": "2026-12-21T14:31:00.510759+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Sintx Technologies, Inc. (0001269026) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "6ed997e941f9b9dac9ce42b3ab95f56456eafb4c230f97631d3454aa1295c6bd": {
+    "first_alert_at": "2026-12-21T14:31:02.121620+00:00",
+    "symbol": "FILER",
+    "title": "8-K - BTCS Inc. (0001436229) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "2c7bf18f9369da7683af45623e1a37f383fa0aeae9b34d39d33ec1daff89e0be": {
+    "first_alert_at": "2026-12-21T14:31:03.122197+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Jaguar Health, Inc. (0001585608) (Filer)",
+    "event_family": "M_AND_A"
   }
 }
