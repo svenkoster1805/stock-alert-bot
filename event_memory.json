@@ -5056,5 +5056,17 @@
     "symbol": "FILER",
     "title": "8-K - Jaguar Health, Inc. (0001585608) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "45cb79f05a2fd77428043ad51954785a42fe225a48bc86c6c6db492a45cfa29b": {
+    "first_alert_at": "2026-12-21T22:11:59.410832+00:00",
+    "symbol": "FILER",
+    "title": "8-K - New ERA Energy & Digital, Inc. (0002028336) (Filer)",
+    "event_family": "M_AND_A"
+  },
+  "9f62e758980c7f7cebf294bf10dd3ee293b211f6f29419e2376b009957752f0c": {
+    "first_alert_at": "2026-12-21T22:12:05.675321+00:00",
+    "symbol": "FILER",
+    "title": "8-K - UNIFI INC (0000100726) (Filer)",
+    "event_family": "M_AND_A"
   }
 }

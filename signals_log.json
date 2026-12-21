@@ -12866,5 +12866,37 @@
       "risk_nl": "Controleer details in de originele bron.",
       "invalidation_nl": "Geen tweede review beschikbaar."
     }
+  },
+  {
+    "time": "2026-12-21T22:12:04.899834+00:00",
+    "symbol": "FILER",
+    "title": "8-K - New ERA Energy & Digital, Inc. (0002028336) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "New ERA Energy & Digital, Inc. heeft op 21 december 2026 een Form 8-K ingediend bij de SEC betreffende de aanname van een materieel definitief akkoord (Item 1.01).",
+      "why_nl": "Een materiële definitieve overeenkomst kan duiden op een strategische overname of fusie die de koerswaarde van het aandeel direct beïnvloedt.",
+      "risk_nl": "De specifieke contractwaarde, de financiële voorwaarden en de exacte inhoud van de transactie ontbreken in de samenvatting van de bron.",
+      "invalidation_nl": "Zolang de formele voorwaarden en de contractwaarde niet bekend zijn gemaakt, is verdere economische impact niet te verifiëren.",
+      "is_already_priced": false,
+      "notes": "Alleen SEC-filing metadata beschikbaar; de inhoud van de overeenkomst moet nog worden geanalyseerd."
+    }
+  },
+  {
+    "time": "2026-12-21T22:12:07.719210+00:00",
+    "symbol": "FILER",
+    "title": "8-K - UNIFI INC (0000100726) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Unifi Inc. heeft op 21 december 2026 een Form 8-K ingediend bij de SEC met meldingen over onder meer een materiële overeenkomst, beëindiging daarvan en financiële verplichtingen.",
+      "why_nl": "De directe vermelding van materiële overeenkomsten en beëindigingen kan duiden op ingrijpende strategische of operationele wijzigingen met een mogelijke impact op de waarde van het aandeel.",
+      "risk_nl": "De specifieke contractwaarden, financiële implicaties en concrete voorwaarden ontbreken in de samenvatting van de bron.",
+      "invalidation_nl": "Zonder openbaarmaking van de volledige contractdetails of definitieve voorwaarden ontbreken de noodzakelijke economische cijfers om een gefundeerde beleggingsbeslissing te nemen.",
+      "is_already_priced": false,
+      "notes": "Alleen basisficatie uit de SEC-filing is bekend; de inhoud van de items vereist verdere verificatie."
+    }
   }
 ]
