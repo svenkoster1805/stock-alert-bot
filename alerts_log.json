@@ -20512,5 +20512,30 @@
       "is_already_priced": false,
       "notes": "Alleen basisficatie uit de SEC-filing is bekend; de inhoud van de items vereist verdere verificatie."
     }
+  },
+  {
+    "time": "2026-12-22T13:39:11.698906+00:00",
+    "symbol": "FILER",
+    "company": "FULLER H B CO (0000039368) (Filer)",
+    "event_key": "3f5a9eb4774002558e28e70d2e11cf80c37baa622e13388240aafe23dea0967a",
+    "event_family": "M_AND_A",
+    "title": "8-K - FULLER H B CO (0000039368) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926040535/0001437749-26-040535-index.htm",
+    "news_age_minutes": 1,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 9,
+      "summary_nl": "Fuller H B Co heeft op 22 december 2026 een formele 8-K melding gedaan bij de SEC over een materiële definitieve overeenkomst en de voltooiing van een overname. Verdere financiële details of contractwaarden zijn direct uit de samenvatting niet af te leiden.",
+      "why_nl": "De afronding van een acquisitie en het aangaan van financiële verplichtingen kunnen de operationele schaal en winstgevendheid van het bedrijf direct beïnvloeden. Dit maakt het relevant voor de langetermijnwaarde van het aandeel.",
+      "risk_nl": "De exacte overnamesom, de financieringsstructuur en eventuele integratierisico's ontbreken in de huidige brongegevens. Zonder deze cijfers is de economische impact op de belegger niet te berekenen.",
+      "invalidation_nl": "Indien uit de volledige documentatie blijkt dat de overname van te verwaarloosbare omvang is of ongunstige financieringsvoorwaarden kent, vervalt de economische waarde.",
+      "is_already_priced": false,
+      "notes": "Raadpleeg het volledige SEC-formulier om de specifieke voorwaarden van de acquisitie te verifiëren."
+    }
   }
 ]

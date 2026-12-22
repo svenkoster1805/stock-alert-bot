@@ -5068,5 +5068,11 @@
     "symbol": "FILER",
     "title": "8-K - UNIFI INC (0000100726) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "3f5a9eb4774002558e28e70d2e11cf80c37baa622e13388240aafe23dea0967a": {
+    "first_alert_at": "2026-12-22T13:39:08.443746+00:00",
+    "symbol": "FILER",
+    "title": "8-K - FULLER H B CO (0000039368) (Filer)",
+    "event_family": "M_AND_A"
   }
 }
