@@ -12914,5 +12914,21 @@
       "is_already_priced": false,
       "notes": "Raadpleeg het volledige SEC-formulier om de specifieke voorwaarden van de acquisitie te verifiëren."
     }
+  },
+  {
+    "time": "2026-12-23T19:38:03.558359+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Bunker Hill Silver Corp. (0001407583) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "AI-review tijdelijk niet beschikbaar.",
+      "why_nl": "De eerste melding is uitsluitend op bron en eventregels verstuurd.",
+      "risk_nl": "Controleer de originele bron zelf.",
+      "invalidation_nl": "Geen tweede review beschikbaar.",
+      "is_already_priced": false,
+      "notes": ""
+    }
   }
 ]
