@@ -1,599 +1,5 @@
 [
   {
-    "time": "2026-10-07T23:33:32.010312+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - reAlpha Tech Corp. (0001859199) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 197,
-    "url": "https://www.sec.gov/Archives/edgar/data/1859199/000121390026107580/0001213900-26-107580-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.010330+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - ARMSTRONG WORLD INDUSTRIES INC (0000007431) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 197,
-    "url": "https://www.sec.gov/Archives/edgar/data/7431/000119312526416977/0001193125-26-416977-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.010449+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Columbus Acquisition Corp/Cayman Islands (0002028201) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 197,
-    "url": "https://www.sec.gov/Archives/edgar/data/2028201/000121390026107578/0001213900-26-107578-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.010466+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Hims & Hers Health, Inc. (0001773751) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 199,
-    "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375126000220/0001773751-26-000220-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.010480+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - LEVI STRAUSS & CO (0000094845) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 200,
-    "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000048/0000094845-26-000048-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306604+00:00",
-    "reason": "te oud voor fastlane (200 min, limiet 30)",
-    "symbol": "FILER",
-    "title": "8-K - SKYWORKS SOLUTIONS, INC. (0000004127) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 200,
-    "url": "https://www.sec.gov/Archives/edgar/data/4127/000110465926114359/0001104659-26-114359-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306654+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Scorpio Tankers Inc. (0001483934) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 124,
-    "url": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026065357/0001628280-26-065357-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306673+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - PAN AMERICAN SILVER CORP (0000771992) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 130,
-    "url": "https://www.sec.gov/Archives/edgar/data/771992/000077199226000071/0000771992-26-000071-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306690+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - AZUL SA (0001432364) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 132,
-    "url": "https://www.sec.gov/Archives/edgar/data/1432364/000143236426000032/0001432364-26-000032-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306704+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - PAN AMERICAN SILVER CORP (0000771992) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 135,
-    "url": "https://www.sec.gov/Archives/edgar/data/771992/000077199226000069/0000771992-26-000069-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306717+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Moolec Science SA (0001937737) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 138,
-    "url": "https://www.sec.gov/Archives/edgar/data/1937737/000121390026107610/0001213900-26-107610-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306730+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Currenc Group Inc. (0001862935) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 139,
-    "url": "https://www.sec.gov/Archives/edgar/data/1862935/000149315226046169/0001493152-26-046169-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306743+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - TORM plc (0001655891) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 141,
-    "url": "https://www.sec.gov/Archives/edgar/data/1655891/000091957426006740/0000919574-26-006740-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306755+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - South Bow Corp (0002019061) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 147,
-    "url": "https://www.sec.gov/Archives/edgar/data/2019061/000117184326006504/0001171843-26-006504-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306770+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Aris Mining Corp (0001964504) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 147,
-    "url": "https://www.sec.gov/Archives/edgar/data/1964504/000175392626001913/0001753926-26-001913-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306783+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Ohmyhome Ltd (0001944902) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 152,
-    "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026107603/0001213900-26-107603-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306796+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - TOP SHIPS INC. (0001296484) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 155,
-    "url": "https://www.sec.gov/Archives/edgar/data/1296484/000117184326006500/0001171843-26-006500-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306809+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - SOUTHEAST AIRPORT GROUP (0001123452) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 178,
-    "url": "https://www.sec.gov/Archives/edgar/data/1123452/000110465926114381/0001104659-26-114381-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306821+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - AerCap Holdings N.V. (0001378789) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 180,
-    "url": "https://www.sec.gov/Archives/edgar/data/1378789/000095015726001081/0000950157-26-001081-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306834+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Murano Global Investments Plc (0001988776) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 180,
-    "url": "https://www.sec.gov/Archives/edgar/data/1988776/000114036126038928/0001140361-26-038928-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306846+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Murano Global Investments Plc (0001988776) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 183,
-    "url": "https://www.sec.gov/Archives/edgar/data/1988776/000114036126038926/0001140361-26-038926-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306860+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Forafric Global PLC (0001903870) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 198,
-    "url": "https://www.sec.gov/Archives/edgar/data/1903870/000149315226046143/0001493152-26-046143-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306873+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Global Ship Lease, Inc. (0001430725) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 198,
-    "url": "https://www.sec.gov/Archives/edgar/data/1430725/000114036126038917/0001140361-26-038917-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306887+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - TORM plc (0001655891) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 205,
-    "url": "https://www.sec.gov/Archives/edgar/data/1655891/000091957426006733/0000919574-26-006733-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306900+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Banco BBVA Argentina S.A. (0000913059) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 207,
-    "url": "https://www.sec.gov/Archives/edgar/data/913059/000129281426004862/0001292814-26-004862-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306914+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - SOS Ltd (0001346610) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 207,
-    "url": "https://www.sec.gov/Archives/edgar/data/1346610/000121390026107574/0001213900-26-107574-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306929+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Diginex Ltd (0002010499) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 208,
-    "url": "https://www.sec.gov/Archives/edgar/data/2010499/000149315226046135/0001493152-26-046135-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306942+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Genenta Science S.p.A. (0001838716) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 208,
-    "url": "https://www.sec.gov/Archives/edgar/data/1838716/000149315226046136/0001493152-26-046136-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306955+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Kanzhun Ltd (0001842827) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 208,
-    "url": "https://www.sec.gov/Archives/edgar/data/1842827/000110465926114353/0001104659-26-114353-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306969+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - TDH Holdings, Inc. (0001684425) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 208,
-    "url": "https://www.sec.gov/Archives/edgar/data/1684425/000121390026107573/0001213900-26-107573-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306982+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Pony AI Inc. (0001969302) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 211,
-    "url": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926114347/0001104659-26-114347-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.306995+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Baidu, Inc. (0001329099) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 211,
-    "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526416952/0001193125-26-416952-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.307009+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - NewGenIvf Group Ltd (0001981662) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 212,
-    "url": "https://www.sec.gov/Archives/edgar/data/1981662/000121390026107570/0001213900-26-107570-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.307022+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - TMD Energy Ltd (0002009714) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 213,
-    "url": "https://www.sec.gov/Archives/edgar/data/2009714/000149315226046130/0001493152-26-046130-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.307034+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "6-K - Abits Group Inc (0001864055) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 223,
-    "url": "https://www.sec.gov/Archives/edgar/data/1864055/000149315226046126/0001493152-26-046126-index.htm"
-  },
-  {
-    "time": "2026-10-07T23:33:32.307075+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "",
-    "title": "Why NorthWestern Energy Group Stock Soared on Wednesday - The Globe and Mail",
-    "publisher": "The Globe and Mail",
-    "age_minutes": 14,
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkZpYVB2X2ExWWRXcE02dy0xdWdtTzdMX3A1MlBxMjdwUGZJZlh2ZzBzZ1drTWZQNG1iZ2cyN2JSbFQ1QzBabXBOSWtLQl9Ucno1ZHVXcnhXcG1LNDZzcjhKYUFBOWpfTjZYUGg1RTMxYWVma0MtcW9PRTJhcWVhcXB1VlVBYzVVck1ZaFZ4UkF6Q1YzYjR3bEhoV01YVG1qN0xSeVNfNmkzd3JnSTFQc2JBc1d3QkQyOWpfamNWd0VnTE45RFVnY1RyWW5saFVnT3pqVk42d1p5QQ?oc=5"
-  },
-  {
-    "time": "2026-10-07T23:33:32.307088+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "",
-    "title": "Why NorthWestern Energy Group Stock Soared on Wednesday - The Motley Fool",
-    "publisher": "The Motley Fool",
-    "age_minutes": 19,
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTi03QnVtZk5zcW4tRlJCNzRYRGozeFhQWHBxY3hVQnBzNXJ3SC1ucDVUXzN0VHgzNUhreWFBRDB0VTE0ZDUwUi1FTk4weDFKbjY1VnNoSHVYTHpMZkYwR2tGcnlEUVBVV0phMTMxSUZ1eGs3WEtDMkJsaUFVTGg3a1pXdGxjYWtJWUFNWnJNNTdDYUJYNXNnVjBSdnZ0MEU?oc=5"
-  },
-  {
-    "time": "2026-10-07T23:33:32.307102+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "",
-    "title": "Sembcorp stock gets an SGD 299 million Singapore contract - AD HOC NEWS",
-    "publisher": "AD HOC NEWS",
-    "age_minutes": 12,
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEF5WGJOVmZudUNraHFIazU3Z0RzSFRkUndRVWljYW8xSWhZS3lFM2U4MTI0dE5LVngwaU5wR0ZObnJ5cHBqOEJXV3JFVzNBTXhFTUpfNlFQRk9kbVJ5N1l6TEtLUlgwcHYtU2tuNzNXb0NuOVVWZDVSMTdRQUtWVUg1aTlPeHNsVy16d01IeWtaNVFKTm5xT0JMQmMyR2Q5em9SaERvdE1SVG8tSG5iVEVzYlR1MWs?oc=5"
-  },
-  {
-    "time": "2026-10-07T23:33:33.261391+00:00",
-    "reason": "Google-result zonder bevestigde oorspronkelijke publicatietijd",
-    "symbol": "ANIP",
-    "title": "Learn Why The Bull Case For ANI Pharmaceuticals (ANIP) Could Change Following FDA Approval - Simply Wall Street",
-    "publisher": "Simply Wall Street",
-    "age_minutes": 49,
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWFfLXNSLWNUZTRUWnF3VWpZQjlzX0RwS05ueEtyX3Aya29kYV9SUUhCWnFzNms5ZFZOZDhSREpPOV9TV1JETHlZRnhlQnRyZ2MtSlY1czhmNE9RcWUzeUZwbWFkdTIwT3N3MEYzUkVHcG95RllGSXA5UDJWTWwxQmx0MmxRNGx6RDR5R3VvTmkzQmNXOTVZMWRXSldJTzBjNzA5VHZxZFpZam1KcE1tV3B2RThWcld5ajFNTjJBblRxSm9PZmVxUmd3ZHJKSG40eExfdGZfdmJWb05OcE41cmlPb1l0UVVr0gHuAUFVX3lxTE0tR3R0OW5XQ3pqVVZ0T3AtTkhILXJEejk4d1ltaW5pNXM1ZFNmNWJBaVhqLU9qcklPUXdfZjR5dXRMTWZDRDdlT0NXbnpIeWRHUWtjcWRoZXhEUXpkb05RYjRKUXRVS2xrazB6eEswbDktUlpibXVYai1iNWRCZEQ1cTd2b19lMmNEQ1BWd2p3UE5ldUtwcVk1LTlveUVQc1BCVHJxZ0tvTDZ1dnlGYm5RYzN3Sm9sSXJmSC1jQzBQMUNkYjRLOHJsR3hMY0dUcll4VFBHd2xlWFh0bkxTMXhHbHQzQmdORVNXWS11WWc?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-    "time": "2026-10-07T23:33:33.261440+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "SAIL",
-    "title": "After a $2.11M sale, Mark McClain proposes another at SailPoint (Nasdaq: SAIL). - Stock Titan",
-    "publisher": "Stock Titan",
-    "age_minutes": 17,
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXM4bTJmV2xfMHh2LVBiOC12V1d4ZkUzdGoxVjVoNTVUZzVQTG5zRnpteUh3OWkwUnZBQndTTlBxMVNkelNtM2h3M2J3a0ktV1pLRnhxTndiNjdMNGFKVk9XTjBrdG9sY3d3WXdhVkJKbmdudmRQNS1RZ0VybG1wa21QMGNmN2ZKdVBQT0MyclBndUpRbXc?oc=5"
-  },
-  {
-    "time": "2026-10-07T23:33:33.261457+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "",
-    "title": "Grail Insiders Sold Shares Worth Over $4.6M - TradingView",
-    "publisher": "TradingView",
-    "age_minutes": 53,
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaThySm9pejBEVENUeWJYdHF4VkVqanhCZ1pSWkpTdzM5LWhCNUo5TUpMeXg4VUtQOEh1SGhaa25NX2xjVGV6bDZVTlEyR3FNVkJ4dXpwbFNOWDFjNEY0cXBjbnRERFFqdjdfeTB0Zk1yYkxDbTlqakxqNHRJcThYeHA0a0M2RmtmLWxPeGZQQVppYlpJQ0xsV2tSam53dDZJLUI0b01SMA?oc=5"
-  },
-  {
-    "time": "2026-10-07T23:33:33.261472+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "",
-    "title": "nCino stock reports a CEO sale worth USD 150,716 - AD HOC NEWS",
-    "publisher": "AD HOC NEWS",
-    "age_minutes": 14,
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemxKY00zck5INzk3Nk9iQkZoc3RqZmVCOHNSNXNHNHhJRkRZZHFQaVdOZ0hDRDlIdkZTSEQyWDNCNE5rUllqNHNGTG5PZXBWeVdnREtQdUx0dE0zMFZzWGRrTHZXdjExc25OZWU3cVlNb3FMVlQ5eS01bjBIdGJsVGVlSUlUbXFGVGo5QngyVEVRZjdrblJkVldSNG4xbUVYak9vNDdjVVVSYlk?oc=5"
-  },
-  {
-    "time": "2026-10-07T23:33:33.261488+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "",
-    "title": "PC Connection chairman & CAO Patricia Gallup sells $1.23m in shares - Investing.com",
-    "publisher": "Investing.com",
-    "age_minutes": 7,
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaDNXM3JsdFJqWEtFYzhrYThPV1FsaFJlUVRNYjBtWldOLWUwNmFXWWZrTmVPSVRMLXVZODFJUnNGdVFlOGZpMF96VzF2bFU3c0pzU3NJYVYwVkNtcW1WNTFqWDBiallLa2wzekdXWVlDdldidHRrb2ZiQVBOZGhoSjByRk52NGxFV3JVLWo0QzJtNkJvZ201c3JKUEoyZndPbnhFVlhoSkJCQUxFQmxiV0V2bHVMLWt4WTJwSjZ6WWFTbUFlR1BmZw?oc=5"
-  },
-  {
-    "time": "2026-10-07T23:33:33.261501+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "",
-    "title": "Porch group CFO Shawn Tabak sells $162k in common stock - Investing.com",
-    "publisher": "Investing.com",
-    "age_minutes": 18,
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZWZfMGFLYk5OdXVwMVNwY1MyMEtsSVhKNWVIX2FSVGQ2MWJBdGdoT1RWYTl6SDVxcURoclcxZVpBU1B5bHBmQzV0Tl9PUUJZc1NFZ1gtVHMyazNRNVhIOGRZLS1zTXRNV0RzM1dSLURJWWY1eTZQQWZNRGZHcHlrRlBqQUQ5REVmYnFOalRDUDVnbWZrVHdvaDRqeEdnU05nampVYWlscXg2ZVR3Q2RsUTM5clFjRFVtT01r?oc=5"
-  },
-  {
-    "time": "2026-10-07T23:33:33.261514+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "",
-    "title": "Form 4 Wex Inc For: 7 October By Investing.com - Investing.com Canada",
-    "publisher": "Investing.com Canada",
-    "age_minutes": 13,
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdWpncDVRV3dzb1VTUzhXemZCSG5HSmZDdFpsTVRUOXJhRGN2Wl9aeUdOXy1RRkJJZjlLd1lwV05udXFIREtfU3N6SXQ1RmVoZURxMDJGZS1BTi1rTDJ4MU9iTmRHMk9ldDJDUUxDbFhiM0RBUzZKSVhoS2VOUEJSU2d2ajI4Sm1NSEZCQWxyWFpoVFk?oc=5"
-  },
-  {
-    "time": "2026-10-07T23:33:33.261527+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "",
-    "title": "About 68% of the units at a Washington apartment complex were modernized before it sold. - Stock Titan",
-    "publisher": "Stock Titan",
-    "age_minutes": 15,
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdlQ0amlaOWdENm90YUNkSjNpRWdlZ2VUc09yMFd6V2pybzNzOUdvWGJvRHBKZUZtODlnaC1QcWdPVUlGRHZlTzB2NkJtSWVRMW9RX3ZNNEpmNFRFUEdjU01SUThrSUcyRFdDRHIwZWlWMzdnYXVzdTJzS3NlZlVPREQ0TWlBYWJ4TXoxbTlLdUZ4aERYNWt3cE11N3hXaUZrNVp6b1RyNzRYbDJyMXV0c3FCNFlxamc?oc=5"
-  },
-  {
-    "time": "2026-10-08T12:59:32.583042+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Beyond Air, Inc. (0001641631) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 18,
-    "url": "https://www.sec.gov/Archives/edgar/data/1641631/000149315226046268/0001493152-26-046268-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.583062+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Vir Biotechnology, Inc. (0001706431) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 20,
-    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026065408/0001628280-26-065408-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.794895+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - bioAffinity Technologies, Inc. (0001712762) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 28,
-    "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226046266/0001493152-26-046266-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.794936+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - POWERCOMPUTE, INC. (0001640384) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 29,
-    "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526417469/0001193125-26-417469-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.794953+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Change Agents Corporation. (0001630212) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 29,
-    "url": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026107737/0001213900-26-107737-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.794974+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - NN INC (0000918541) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 29,
-    "url": "https://www.sec.gov/Archives/edgar/data/918541/000091854126000107/0000918541-26-000107-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.794989+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Innventure, Inc. (0002001557) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 37,
-    "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000192/0002001557-26-000192-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.795003+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Mission Produce, Inc. (0001802974) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 40,
-    "url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000046/0001802974-26-000046-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.795017+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Byrna Technologies Inc. (0001354866) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 49,
-    "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032354/0001437749-26-032354-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.988353+00:00",
-    "reason": "te oud voor fastlane (55 min, limiet 30)",
-    "symbol": "FILER",
-    "title": "8-K - AQUABOUNTY TECHNOLOGIES INC (0001603978) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 55,
-    "url": "https://www.sec.gov/Archives/edgar/data/1603978/000160397826000092/0001603978-26-000092-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.988408+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - NextTrip, Inc. (0000788611) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 58,
-    "url": "https://www.sec.gov/Archives/edgar/data/788611/000149315226046261/0001493152-26-046261-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.988426+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Dragonfly Energy Holdings Corp. (0001847986) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 58,
-    "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226046260/0001493152-26-046260-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.988439+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - NOVAGOLD RESOURCES INC (0001173420) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 58,
-    "url": "https://www.sec.gov/Archives/edgar/data/1173420/000117184326006528/0001171843-26-006528-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.988453+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - DiamondRock Hospitality Co (0001298946) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 75,
-    "url": "https://www.sec.gov/Archives/edgar/data/1298946/000129894626000043/0001298946-26-000043-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.988466+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Hyperfine, Inc. (0001833769) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 78,
-    "url": "https://www.sec.gov/Archives/edgar/data/1833769/000119312526417437/0001193125-26-417437-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.988481+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - ConnectOne Bancorp, Inc. (0000712771) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 89,
-    "url": "https://www.sec.gov/Archives/edgar/data/712771/000143774926032352/0001437749-26-032352-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.988494+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Virginia National Bankshares Corp (0001572334) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 89,
-    "url": "https://www.sec.gov/Archives/edgar/data/1572334/000119312526417432/0001193125-26-417432-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:32.988506+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - ANGIODYNAMICS INC (0001275187) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 101,
-    "url": "https://www.sec.gov/Archives/edgar/data/1275187/000114036126039020/0001140361-26-039020-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:33.183504+00:00",
-    "reason": "te oud voor fastlane (103 min, limiet 30)",
-    "symbol": "FILER",
-    "title": "8-K - ANGIODYNAMICS INC (0001275187) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 103,
-    "url": "https://www.sec.gov/Archives/edgar/data/1275187/000114036126039019/0001140361-26-039019-index.htm"
-  },
-  {
-    "time": "2026-10-08T12:59:33.435081+00:00",
-    "reason": "te oud voor fastlane (111 min, limiet 30)",
-    "symbol": "FILER",
-    "title": "8-K - Crescent Energy Co (0001866175) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 111,
-    "url": "https://www.sec.gov/Archives/edgar/data/1866175/000162828026065385/0001628280-26-065385-index.htm"
-  },
-  {
     "time": "2026-10-08T12:59:33.435137+00:00",
     "reason": "geen relevante catalyst of negatief corporate risk",
     "symbol": "FILER",
@@ -107998,5 +107404,599 @@
     "publisher": "BigGo Finance",
     "age_minutes": 56,
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxcHRMSHJ4VGlfcnpJYVdjajljNnJsZ3lIWnY5TzhBWG9JQ19VQml2WENlems2YmRuTlBxT3d2TW1NMnJzbThDTDdqUldVV1U1M3pEV0Frbk1Qay1vdkgxWlc4ME1jUnB6WDVJWmd3d0gzcktNZ1E?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:38.243804+00:00",
+    "reason": "te oud voor fastlane (111 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - Estrella Immunopharma, Inc. (0001844417) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 111,
+    "url": "https://www.sec.gov/Archives/edgar/data/1844417/000121390026131998/0001213900-26-131998-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.243847+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Arcutis Biotherapeutics, Inc. (0001787306) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 114,
+    "url": "https://www.sec.gov/Archives/edgar/data/1787306/000162828026080962/0001628280-26-080962-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.243861+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - DYNAMIC AEROSPACE SYSTEMS Corp (0001854526) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 115,
+    "url": "https://www.sec.gov/Archives/edgar/data/1854526/000143774926040602/0001437749-26-040602-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.263249+00:00",
+    "reason": "te oud voor fastlane (118 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - LEE ENTERPRISES, Inc (0000058361) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 118,
+    "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000089/0000058361-26-000089-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.263313+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - MASTEC INC (0000015615) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 119,
+    "url": "https://www.sec.gov/Archives/edgar/data/15615/000119312526507024/0001193125-26-507024-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.263329+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - TAP REAL ESTATE TECHNOLOGIES, INC. (0001119190) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 119,
+    "url": "https://www.sec.gov/Archives/edgar/data/1119190/000149315226057930/0001493152-26-057930-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.263341+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Constellation Energy Corp (0001868275) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 120,
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/0001868275-26-000134-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.263358+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - CONSTELLATION ENERGY GENERATION LLC (0001168165) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 120,
+    "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000134/0001868275-26-000134-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.263368+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Maison Solutions Inc. (0001892292) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 122,
+    "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026131988/0001213900-26-131988-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.287297+00:00",
+    "reason": "te oud voor fastlane (123 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - Serapha Bio, Inc. (0001782303) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 123,
+    "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/0001193125-26-507016-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.287338+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Vistra Corp. (0001692819) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 124,
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/0001140361-26-049274-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.287351+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Ellington Financial Inc. (0001411342) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 126,
+    "url": "https://www.sec.gov/Archives/edgar/data/1411342/000162828026080957/0001628280-26-080957-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.287361+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Virtu Financial, Inc. (0001592386) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 128,
+    "url": "https://www.sec.gov/Archives/edgar/data/1592386/000110465926140174/0001104659-26-140174-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.287371+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - CNL Strategic Residential Credit, Inc. (0002066337) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 130,
+    "url": "https://www.sec.gov/Archives/edgar/data/2066337/000143774926040597/0001437749-26-040597-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.287380+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Massimo Group (0001952853) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 130,
+    "url": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226057917/0001493152-26-057917-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.287403+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - HIVE Digital Technologies Ltd. (0001720424) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 132,
+    "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326006660/0001062993-26-006660-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.309355+00:00",
+    "reason": "te oud voor fastlane (134 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - ENCORE CAPITAL GROUP INC (0001084961) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 134,
+    "url": "https://www.sec.gov/Archives/edgar/data/1084961/000108496126000072/0001084961-26-000072-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.330715+00:00",
+    "reason": "te oud voor fastlane (139 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - Totaligent, Inc. (0000846377) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 139,
+    "url": "https://www.sec.gov/Archives/edgar/data/846377/000147793226007694/0001477932-26-007694-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.350802+00:00",
+    "reason": "te oud voor fastlane (140 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K/A - Hepion Pharmaceuticals, Inc. (0001583771) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 140,
+    "url": "https://www.sec.gov/Archives/edgar/data/1583771/000149315226057914/0001493152-26-057914-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.350839+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K/A - Ernexa Therapeutics Inc. (0000748592) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 140,
+    "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226057913/0001493152-26-057913-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.350851+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Ernexa Therapeutics Inc. (0000748592) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 140,
+    "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226057912/0001493152-26-057912-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.350872+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Brookfield Asset Management Ltd. (0001937926) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 140,
+    "url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326008231/0001171843-26-008231-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.350882+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - reAlpha Tech Corp. (0001859199) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 140,
+    "url": "https://www.sec.gov/Archives/edgar/data/1859199/000121390026131975/0001213900-26-131975-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.350891+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - KLX Energy Services Holdings, Inc. (0001738827) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 144,
+    "url": "https://www.sec.gov/Archives/edgar/data/1738827/000119312526506963/0001193125-26-506963-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.350900+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Bridgewater Bancshares Inc (0001341317) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 146,
+    "url": "https://www.sec.gov/Archives/edgar/data/1341317/000110465926140155/0001104659-26-140155-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.368986+00:00",
+    "reason": "te oud voor fastlane (149 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - MARCUS CORP (0000062234) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 149,
+    "url": "https://www.sec.gov/Archives/edgar/data/62234/000006223426000051/0000062234-26-000051-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.369018+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - 5C Lending Partners Corp. (0001998387) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 149,
+    "url": "https://www.sec.gov/Archives/edgar/data/1998387/000093041326003694/0000930413-26-003694-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.369030+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - WhiteFiber, Inc. (0002042022) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 151,
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/0001213900-26-131969-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.387139+00:00",
+    "reason": "te oud voor fastlane (151 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - MidCap Financial Investment Corp (0001278752) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 151,
+    "url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526506950/0001193125-26-506950-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407843+00:00",
+    "reason": "te oud voor fastlane (154 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - GlobalTech Corp (0001938338) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 154,
+    "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226007691/0001477932-26-007691-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407876+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Agassi Sports Entertainment Corp. (0000930245) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 154,
+    "url": "https://www.sec.gov/Archives/edgar/data/930245/000149315226057908/0001493152-26-057908-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407887+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Global Interactive Technologies, Inc. (0001911545) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 155,
+    "url": "https://www.sec.gov/Archives/edgar/data/1911545/000149315226057906/0001493152-26-057906-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407899+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Shutterstock, Inc. (0001549346) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 158,
+    "url": "https://www.sec.gov/Archives/edgar/data/1549346/000162828026080933/0001628280-26-080933-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407909+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Compass Diversified Holdings (0001345126) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 159,
+    "url": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000081/0001345126-26-000081-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407918+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Compass Group Diversified Holdings LLC (0001345122) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 159,
+    "url": "https://www.sec.gov/Archives/edgar/data/1345122/000134512626000081/0001345126-26-000081-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407926+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Ambow Education Holding Ltd. (0001494558) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 163,
+    "url": "https://www.sec.gov/Archives/edgar/data/1494558/000121390026131963/0001213900-26-131963-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407935+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Gouverneur Bancorp, Inc./MD/ (0001978811) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 164,
+    "url": "https://www.sec.gov/Archives/edgar/data/1978811/000110465926140132/0001104659-26-140132-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407943+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Sprout Social, Inc. (0001517375) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 165,
+    "url": "https://www.sec.gov/Archives/edgar/data/1517375/000162828026080928/0001628280-26-080928-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407952+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - PennantPark Private Income Fund (0002089126) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 165,
+    "url": "https://www.sec.gov/Archives/edgar/data/2089126/000119312526506926/0001193125-26-506926-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.407960+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - UNIVEST FINANCIAL Corp (0000102212) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 165,
+    "url": "https://www.sec.gov/Archives/edgar/data/102212/000010221226000047/0000102212-26-000047-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.427044+00:00",
+    "reason": "te oud voor fastlane (165 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - Shepherd's Finance, LLC (0001544190) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 165,
+    "url": "https://www.sec.gov/Archives/edgar/data/1544190/000149315226057902/0001493152-26-057902-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.561671+00:00",
+    "reason": "te oud voor fastlane (166 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - Fusemachines Inc. (0002033383) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 166,
+    "url": "https://www.sec.gov/Archives/edgar/data/2033383/000149315226057901/0001493152-26-057901-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.561720+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Hub Group, Inc. (0000940942) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 166,
+    "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/0001193125-26-506924-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.561733+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K/A - BANK 2026-BNK53 (0002167004) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 166,
+    "url": "https://www.sec.gov/Archives/edgar/data/2167004/000153949726003406/0001539497-26-003406-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.561742+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - FEDERAL AGRICULTURAL MORTGAGE CORP (0000845877) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 166,
+    "url": "https://www.sec.gov/Archives/edgar/data/845877/000084587726000146/0000845877-26-000146-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.561751+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Cerence Inc. (0001768267) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 167,
+    "url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026080924/0001628280-26-080924-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.561761+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Millrose Properties, Inc. (0002017206) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 168,
+    "url": "https://www.sec.gov/Archives/edgar/data/2017206/000119312526506922/0001193125-26-506922-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.561784+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Boost Run Inc. (0002090646) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 169,
+    "url": "https://www.sec.gov/Archives/edgar/data/2090646/000149315226057896/0001493152-26-057896-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.584042+00:00",
+    "reason": "te oud voor fastlane (169 min, limiet 30)",
+    "symbol": "FILER",
+    "title": "8-K - Quetta Acquisition Corp (0001978528) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 169,
+    "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226057897/0001493152-26-057897-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.584082+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "FILER",
+    "title": "8-K - Tron Inc. (0001956744) (Filer)",
+    "publisher": "SEC.gov",
+    "age_minutes": 169,
+    "url": "https://www.sec.gov/Archives/edgar/data/1956744/000149315226057898/0001493152-26-057898-index.htm"
+  },
+  {
+    "time": "2026-12-23T00:20:38.584166+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Chubb to Buy ASSA Seguros for $1.2B - Briefs Finance",
+    "publisher": "Briefs Finance",
+    "age_minutes": 58,
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUpGR2tVZEJjZDZFUjRMaEZsODhrTGZsN3M2UWx6RGVHSms3NjN5ZkpfTGdKeEdkZ1AzZTNkV1M5dlV0M2gyamhYVm4zQVQzM1ExR0o3ZTh0QkJaY2FlcXAwN3N6bzFZQ3lmQjY5Y1lRV0RMYm9qUGFPdFRDQjR0aGc4WEs?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:38.584179+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Boxlight Announces 1-for-12 Reverse Stock Split of Class A Common Stock - Quantisnow",
+    "publisher": "Quantisnow",
+    "age_minutes": 20,
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDNnT1R0ak91cDh0cFZyT0tIcy1ZZmdlNnQ4ejd3X1N6eUdkTmtDNlp3bzVqbzVqaGNHN3BvWU1Gdm15TWZFUG1mSVVHUHI5ZVNMTXIzSzdXeGE4RWZZbWV0TW5IX1NVZFhzS3loSGJHQXliYVNlOExjeEc5d1IyN3dIaktxYWhTZWlHTVBKSE9CVU5ycEFOT3NQWTZsS1E2NVlHdmdfWQ?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:38.768566+00:00",
+    "reason": "ticker kon niet betrouwbaar worden gekoppeld",
+    "symbol": "",
+    "title": "Butterfield Files Pro Forma and Risk Disclosures for CIBC Caribbean Acquisition - Minichart",
+    "publisher": "Minichart",
+    "age_minutes": 46,
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZlg5UzhZWm1WY3daUVNHQm9sRnBrLTZwaHRYZTJ4WjRZZWdpQTRzejZkbV9GZTJMTl9ZRGdDVVN3cnVCbkY2Tmp3TjdMeTNBdjA3X2t2UjV5dXBzcnhhVjIxTURkR2cxODYwclNLM0hia19vbHNBMXdfTDdZUVJrekIxakFEcXkyNEtSellnbVB3bEZpT0dIMl8zZUVXZ0lhQXhGX2lYMVNOSlJtT2NpRk4zRzVGOXk1UHpyYzBSdU9DaGdwMGpDbUZ2bGdmczhXb3l3c0NpaTJvalRvZUQ5a3NTbnh3dFFGcHVPc2pPM2NkbWM?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "time": "2026-12-23T00:20:38.768611+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "L&T Technology Services stock lands USD 50 million cyber deal - AD HOC NEWS",
+    "publisher": "AD HOC NEWS",
+    "age_minutes": 26,
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX1pEV3Q1eVNBRTZ4b2JPbW01cnNITGRCWTdyb3BMVUs1Qm1sekZwQ2IwWmJSSmR0ZlU0OHZSX0NyTjdXRy1mdEpYRUN3blVYZjAtMDV4aHU4VWxJRWFtWTQ5MG5URVFYX3ZSVGZkTTVNQ1hSN3NRWXdDNG1OYV8tTTd3Wl8tYnF6cFBIVFUyY1U4UVAtdW1RaDM3ZUVwU19ydktMU3lHY3RBZjYzamJfNTVwbUFaemN5WEtlbUZEZFdyUQ?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:38.768622+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Gilead Stock Jumps After FDA Approves $618,000 Cancer Treatment - Coinpaper",
+    "publisher": "Coinpaper",
+    "age_minutes": 19,
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaUJjNTlLS09TYTZIR3RwdjMzd1J1SGFFSVpYOFZsQWFDRHZmZW5oZkpZT3lNaUpiWkdHemM0ekhkVFNHT2k2bjFpU21zMFdtblQxX1hYeXpfRGhOY0Q4cjE5RXRjWFN5RTktUXJTMUZKS09pRkRTNmRPZ21vNWl4alR3aTlyVGNrS0hucDhvNkp3RDA2?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:38.768634+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions - The Globe and Mail",
+    "publisher": "The Globe and Mail",
+    "age_minutes": 44,
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQU1JjcjQ0djVFQVlqak5XRWI2c1FZMlNneGRXTFN6OWdqWnItS3g1dkJMT0hodzJVZWNCckgwN1BibnZvcF9pV3F5ZG1tSUhtaWFpcGh6V2NzZWVoNWVVU1VVN2hzRVRfM0dQYWFRTU04eHprZVJUTFJYZFlHemxTS0FxVUhOMDhLd0tYd09JdXFBeDEza1U3UWtjQUthbmtCOGtpZE56cVdMWmM4SEkyUXRJLUpQOHpONHVIWWN4ZGp3MWNEb1pwbkctQ2xTZFRzMHRPY3FyOVBLZGZDbDNYWkJIVnVHMFJPRFplMEdobUNxNnRyT1lQQzVrU2I2U24xTEln?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:38.956602+00:00",
+    "reason": "ticker kon niet betrouwbaar worden gekoppeld",
+    "symbol": "",
+    "title": "Krispy Kreme, Inc. Completes Sale of Canadian Operations - Nasdaq",
+    "publisher": "Nasdaq",
+    "age_minutes": 11,
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNy16dHlQRjFRNWp6WHVDUWhLZjRxY0k0Nzdha253QjlOWHlvZnBzS2JjbDh5WVJTTV8tSnFsUldLdDNHUG5QalBzTmNSUHp2LUFPeGNGamNBakx2VFdLamtwWFBGQ0JGc3dua3JxbVlMTnVDdWg4d2dLOEl2MEtBZFZoaWNwUUVUdWdB?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "time": "2026-12-23T00:20:39.149405+00:00",
+    "reason": "ticker kon niet betrouwbaar worden gekoppeld",
+    "symbol": "",
+    "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Reuters",
+    "publisher": "Reuters",
+    "age_minutes": 31,
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "time": "2026-12-23T00:20:39.149451+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Navan, Inc. Insider Trading Activity - StockTitan",
+    "publisher": "StockTitan",
+    "age_minutes": 13,
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0tsZ2NiQVJSZzBnTThFSWxxajlvT1RFbTJPTlF5cmtRZU1RaEtsYVBIYml0NGxjU0hfODVzRmdVQlpsWFIxeVVMaXBZWVFEZTJfWFVRRzk1bWlpYlY1czZURmx1STFNWU90Z0RERjljQW1EUzNpRkxEUWFuLUFtM18tcXB3Y2NIaU5HX184Smt4RjhnMlNYMXZLQ25hSGZOZW15WkNR?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:39.149464+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Sinar Mas deal likely to unlock value for Bumi Armada - KLSE Screener",
+    "publisher": "KLSE Screener",
+    "age_minutes": 43,
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd2p3Zmhkb3c5WkxhcUgxYUt6ZlQzZ2NrakpIdDFnZXZlWkVWMDlmamtBUHU4WmhJUk9XeUhKXzZ5UTc0ZHB1RWZrRlFBc1dkSE83NEVSSndPT3FWZ1Z1ZUlLSFVOX2JTZGRjWkxjdUhqdTZpQ2F2eER4R3l6cTVaTEhmMGhfZFNTV29tdkkzR2RjUEpaUkJvQkZRdUg1Um5iRm51RkFR?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:39.149475+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Hyperscale Data Amends Exchange Offer: $0.34 Per Share in Cash and 12% Preferred Stock - Minichart",
+    "publisher": "Minichart",
+    "age_minutes": 7,
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZk9UcnYwRC1CSWlwcW1nYU9pWkhUTDZTbTlGNl9PdkhfOXpEbXExRWJYVEdoQjUxZHRfbTdieXhma0lYU1A1eUtOM3k3NDd0TkVFb3h2NVN3cmFmWEJKS19DZFdWMVc5ajVVNmtaOVhMaUZlUTU1TUszNDg5TS1yWHozRUpMTjh5YjljbVBKekNrdE96WGx5WERzcXVUWDdSQzlaMFJVdzlvVG0zTDYwVGtoaWYtUzVCenlHemllZXdfZy1lRkVsM0lucE10TDB4MFVGRnRJQXZ6bXVTc08yR0F5Tk9kMTEyTnVIQWlEVS0xbmU2ZTlJTA?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:39.149485+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Microbot Medical Signs $30 Million At-the-Market Stock Sales Agreement | MBOT 8-K - Minichart",
+    "publisher": "Minichart",
+    "age_minutes": 28,
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOanBiWjZLYUlaMUVUd2s2bXd6MlpxLXhKYWtLYUZ0NXNrREhWdmM4eVdXUXJ1WXVHSktucHlDak9CaUcteW8tdjRQX1QyQXFHR1VES2FsVzNpU0Vza2ZYTVctb2tMOXVhbUxvcmlkeHlJaS1tM3EtVTFQeHFQWDBjcnFxX1hDYndXVnNERlM3Sl9xMDZwR3VUWExKX2ZhcU1iYUVDdnJNbUdwSjNZQi1XZGV3Qmt0TWdMQ1lzRC1fMlUwLWFaMjd2a3g4V2tBWXFCU1lTVkZ5NGpFWUpNWEdyMXFEd0YtSG1fcFNfYko3TVJhdw?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:39.149495+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "INGM",
+    "title": "Ingram Micro (INGM) Sets $26.85 Secondary Offering With Concurrent Buyback - Minichart",
+    "publisher": "Minichart",
+    "age_minutes": 41,
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZTM0QVAzVGV2MmpFZklfMXBETnhJN253U3JEYy1QTWhwR0tIWTdaWHo5VjlYQmVuRV9OMEJIbjJFT2JQdDA2Ylc3LVZRaml4M2pjQmJaOFBoZ2dDQkNyZDVsVXdsOFJfNm5KWjR0WTJfckF4UG1EV0owaHExYUFMelpZeEx5LW9MUkhoYW5tX0h5Vk5XVWtteEREd2FSQWJNd00xNUpWNHUwVUNVUFdralZhQ2xmYnU4emtSRDJXZGtBU2VnaUcwcVZMcDdWTEdCWHhrUl9jR1BrZ0o2M2RSRmRUd3NlUzVX?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:39.149506+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "ani pharmaceuticals director Matthew Leonard sells $215,664 in stock - Investing.com",
+    "publisher": "Investing.com",
+    "age_minutes": 30,
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZXI2QjdNOVdtN0NUNHl3bURBcmhhdXZaNVhxLW5PYTdsVjZ3R3RoX2RHbkxudTZFNmM3MXZKVzdnVnpNS2I0NEtwbVBSRU1qQ2prbEh5YzB6REt4bzlGV0dJeU44RFRUQVlmNHc2d18tMUVJQlJLTmFjREJUOTBXS0lfVnhWd3FtTXJVdlRYakJ6M2lTdDdBLW9raXFpR0dXam5OeXBCX0g0Q0JGUGczTGE5RHRsR0VQTUZfS2RkNlNwS09TRHRMSjFRNA?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:39.149517+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Tocvan Announces Closing of $1.71 Million Final Tranche of Non-Brokered Private Placement for Total Offering Proceeds of $4.17 Million - TradingView",
+    "publisher": "TradingView",
+    "age_minutes": 55,
+    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPT2dicHRkRVEwdnJIam5FM3EwSC1jLWJRTTN4WXoteVhJS2NyTFdmeWVuMlR4V0dRbF9YSUlQc0drd1dDUWFEVVZkMWdmdC00TUVfMkNpd1FWRlNkUGhvamh0d0phcmk5TU5rWjJfajFfUGZHRlBCdWpkQ1hzcXhoV0ZJd2RUSHN4eTNWT2ZURm43NVhGdVh3em9IRVFYc3lfVWJHSTRMZEpURXlBTWpDbGZPdFhFYnRkSUkxQVJNY1MxZ1lfT3Q2OEd6Uy1rM2duX0ZmOWhfcjJVSF9xbFNJM2llWDVqNlhGMW5IalVOc1ptUnlqbm9RRnd2SDViWkdsWENSangwWXBPaUx4MERBVzNEM0VwYkt4Y3F4TQ?oc=5"
+  },
+  {
+    "time": "2026-12-23T00:20:39.149531+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Domino’s Pizza director Andrew Balson sells $3.66M in stock By Investing.com - Investing.com Canada",
+    "publisher": "Investing.com Canada",
+    "age_minutes": 12,
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0RackhCdHBISy1xWHRxS1B6VVdwVGZIaXNaeFRhR1Zrd3dJdld5Nm9XZjlWaDVrcnl6VEpDN0VJVEM1WHdOZm5iVlJSbFJDckdLQk1jSk5WNVQ4TVVIYndISXRpeVk5T01lRzlCXzRQVTk1UGZpWm54bFZDSWxKUENUb2YtNlNHSkk1aWJod2c4TnhOSFJwQzloSzBELUFDSTdJSTk3Q3JLNXZlWkFTUFByY093ZVdH?oc=5"
   }
 ]
