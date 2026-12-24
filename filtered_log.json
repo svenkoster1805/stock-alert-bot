@@ -1,59 +1,5 @@
 [
   {
-    "time": "2026-10-09T12:45:51.982942+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - APPLIED ENERGETICS, INC. (0000879911) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 15,
-    "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026108233/0001213900-26-108233-index.htm"
-  },
-  {
-    "time": "2026-10-09T12:45:52.700327+00:00",
-    "reason": "te oud voor fastlane (33 min, limiet 30)",
-    "symbol": "FILER",
-    "title": "8-K - Stride, Inc. (0001157408) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 33,
-    "url": "https://www.sec.gov/Archives/edgar/data/1157408/000110465926114863/0001104659-26-114863-index.htm"
-  },
-  {
-    "time": "2026-10-09T12:45:52.856189+00:00",
-    "reason": "te oud voor fastlane (43 min, limiet 30)",
-    "symbol": "FILER",
-    "title": "8-K - Iron Horse Acquisition II Corp. (0002051985) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 43,
-    "url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026108221/0001213900-26-108221-index.htm"
-  },
-  {
-    "time": "2026-10-09T12:45:52.982482+00:00",
-    "reason": "te oud voor fastlane (45 min, limiet 30)",
-    "symbol": "FILER",
-    "title": "8-K - authID Inc. (0001534154) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 45,
-    "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026108219/0001213900-26-108219-index.htm"
-  },
-  {
-    "time": "2026-10-09T12:45:52.982539+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Marwynn Holdings, Inc. (0002030522) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 45,
-    "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026108218/0001213900-26-108218-index.htm"
-  },
-  {
-    "time": "2026-10-09T12:45:52.982550+00:00",
-    "reason": "geen relevante catalyst of negatief corporate risk",
-    "symbol": "FILER",
-    "title": "8-K - Quince Therapeutics, Inc. (0001662774) (Filer)",
-    "publisher": "SEC.gov",
-    "age_minutes": 46,
-    "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526418538/0001193125-26-418538-index.htm"
-  },
-  {
     "time": "2026-10-09T12:45:52.982560+00:00",
     "reason": "geen relevante catalyst of negatief corporate risk",
     "symbol": "FILER",
@@ -107998,5 +107944,59 @@
     "publisher": "Business Outreach Magazine",
     "age_minutes": 59,
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DVjcwYjgtOUtpTHJSWDRkQnNVa0RkWW9SdTBQa3NORjlkM1B1QXFxeHZPXzRRV0NyZzdyb0N0bVF3WkNaNWVkT0xMcEllOFpwWENFX04yZDVtMzhZNmNpd1hSeHBoaXd3c0hHWQ?oc=5"
+  },
+  {
+    "time": "2026-12-24T19:37:27.461780+00:00",
+    "reason": "ticker kon niet betrouwbaar worden gekoppeld",
+    "symbol": "",
+    "title": "Ares Infrastructure Equity fund managed by Ares Management Corporation entered into a definitive agreement to acquire XPLR Infrastructure, LP. - marketscreener.com",
+    "publisher": "marketscreener.com",
+    "age_minutes": 31,
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSTBtbUxzSy0yTFlxZmc3NjRpWEV1dGpxUkVzQi01MlFLSmpqbzZiQlJCbkpSR29tSFVIcTMwRzkwd0pmN0FmOW1Ja2VrdDRtMnJwazdqM2w1NFJRN1RBMVoyMHo0VnMzbHg3UWJCSzl3dkh4aDBNUXJGQTJVVG84OGJhMFZkMW1DdXVBQnNxVEoxNmRxNnRmOWJFblJQX1k0Wm1fVVhGNnQtVHlwVkc2NFJOU3FvSEFTSVp1ZXg0RVpETmVRNTJ0WVhydkdLaFJfQ1FGWmU2UDB4VmtrTXFxTmF0dzlDODNi?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "time": "2026-12-24T19:37:27.461833+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Canadian Uranium closes C$22.6M Carrot River deal in Saskatchewan - Dealroom",
+    "publisher": "Dealroom",
+    "age_minutes": 20,
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZVZwMHdPMTZZWTRxSFR4VDVsQXZuMnVKMFN6WWN0MzRyazVrb2lLRy1EQUV6bGgwcF9Sd05lT01ya19RU0l4ZTdnVy1mYkFiN2hNTzBJdDJPVHB1S09zWGtuVjVlUXBmYjAyaVJNamZDaEl0TTFoWVpPSlVueFdnQ2RyLUgtdzFvanZhSlpwMkE1UnRSSFV1dmE5TExsblJI?oc=5"
+  },
+  {
+    "time": "2026-12-24T19:37:27.461847+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Volatility Shares to Reverse-Split XRP Futures ETF XRPI 1-for-10, Raising Full Cash-Out Risk for Holders of Nine Shares or Fewer - bloomingbit",
+    "publisher": "bloomingbit",
+    "age_minutes": 15,
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01dWRmVUNia2JqWjF4QjdPQXJvN2NwM1owMVhpZmNqNXVOdlBHLTFxZk9NZWZDMjRVMXJRd3A1SFkxQ0NzTUR1T0trWm84N0o0UzFjZw?oc=5"
+  },
+  {
+    "time": "2026-12-24T19:37:27.461857+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Maharaja Polyfab IPO: Check IPO date, lot size and Price - HDFC Sky",
+    "publisher": "HDFC Sky",
+    "age_minutes": 11,
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GRUlNeEplb1RwYjFKVndIbV9xNGxkU0tWeGRxeElkQjJ1RFNjdzFoTmFkSkFSX0k4VGlKejFTdF9wVGF3blAtYU50OVZIVVpOZUlCMUlFYlZBSVlf?oc=5"
+  },
+  {
+    "time": "2026-12-24T19:37:27.461870+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Microsoft stock gains 1.46% as signals complicate daily outlook - The Cryptonomist",
+    "publisher": "The Cryptonomist",
+    "age_minutes": 17,
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3dUVVBCTGlkalh0UnEwVjFzbS05em9TSzFtZm1jVGJfaTZ6TVhlUmpiMEpYVUZTNGpWSEZjRXBvNFZUZllqaTFGY0dTYUVJTVJGUjNwVFF5S1hnaUxpclh0NU00VEZjV1VJRi1KQ2g1QkktUFIzNHl1NFZFcmxsbXoyYU5ENmN3?oc=5"
+  },
+  {
+    "time": "2026-12-24T19:37:27.461881+00:00",
+    "reason": "geen relevante catalyst of negatief corporate risk",
+    "symbol": "",
+    "title": "Broadcom stock Analysis closes at $398.35 with mixed signals - The Cryptonomist",
+    "publisher": "The Cryptonomist",
+    "age_minutes": 27,
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYmViOVNiQXdlTU4weWg4OXUyS0hhdTdkZjZaSzNPMDdRUFNjWVp6ck5yc1Y2aGlDX0k1b3IzVmlBMGZ0cC1aenF5eEdFYnp2YnpwUi1rYWp0WXN6dDM4X3ZrbmFTdDVSV3l0NDZGemFGNW1Wb2JTMGR2NXJSc0xPXy1B?oc=5"
   }
 ]
