@@ -7630,5 +7630,14 @@
     "event_family": "M_AND_A",
     "news_age_minutes": 28,
     "original_time_verified": true
+  },
+  {
+    "time": "2026-12-29T14:41:30.036030+00:00",
+    "symbol": "FILER",
+    "publisher": "SEC.gov",
+    "source_kind": "sec",
+    "event_family": "M_AND_A",
+    "news_age_minutes": 12,
+    "original_time_verified": true
   }
 ]

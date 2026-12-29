@@ -5080,5 +5080,11 @@
     "symbol": "FILER",
     "title": "8-K - Bunker Hill Silver Corp. (0001407583) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "cd65d7d2dbda1670d6de76d4a4e8385e1e032a1f459525fa6d3850c8338ef4f8": {
+    "first_alert_at": "2026-12-29T14:41:30.036012+00:00",
+    "symbol": "FILER",
+    "title": "8-K - AIM ImmunoTech Inc. (0000946644) (Filer)",
+    "event_family": "M_AND_A"
   }
 }

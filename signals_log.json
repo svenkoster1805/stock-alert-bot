@@ -12930,5 +12930,21 @@
       "is_already_priced": false,
       "notes": ""
     }
+  },
+  {
+    "time": "2026-12-29T14:41:31.278116+00:00",
+    "symbol": "FILER",
+    "title": "8-K - AIM ImmunoTech Inc. (0000946644) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "AIM ImmunoTech Inc. heeft op 29 december 2026 een Form 8-K ingediend bij de SEC met vermelding van Item 1.01 (Entry into a Material Definitive Agreement). Verdere contractdetails of financiële voorwaarden zijn in de bron niet vermeld.",
+      "why_nl": "Een definitieve materiële overeenkomst kan duiden op een strategische transactie of fusie- en overnameactiviteit die de waarde van het aandeel kan beïnvloeden. Zonder concrete cijfers is de economische impact echter nog niet te berekenen.",
+      "risk_nl": "De exacte contractwaarde, voorwaarden en de aard van de overeenkomst ontbreken volledig in deze melding. Hierdoor bestaat het risico op verkeerde interpretatie van de feitelijke economische betekenis.",
+      "invalidation_nl": "De melding bevat geen enkele contractwaarde of definitieve transactievoorwaarden die een directe beleggingsbeslissing rechtvaardigen.",
+      "is_already_priced": false,
+      "notes": "Alleen basisfirmering uit SEC-filing beschikbaar zonder inhoudelijke details."
+    }
   }
 ]
