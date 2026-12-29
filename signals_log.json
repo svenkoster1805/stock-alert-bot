@@ -12946,5 +12946,235 @@
       "is_already_priced": false,
       "notes": "Alleen basisfirmering uit SEC-filing beschikbaar zonder inhoudelijke details."
     }
+  },
+  {
+    "time": "2026-12-29T21:34:50.507480+00:00",
+    "symbol": "FILER",
+    "title": "8-K - LanzaTech Global, Inc. (0001843724) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 9,
+      "summary_nl": "LanzaTech Global heeft een 8-K formulier ingediend bij de SEC met vermelding van een materiële definitieve overeenkomst, een financiële verplichting en niet-geregistreerde aandelenverkopen. Verdere details over de specifieke voorwaarden en contractwaarde ontbreken in de samenvatting.",
+      "why_nl": "Materiële definitieve overeenkomsten en nieuwe financiële verplichtingen kunnen de kapitaalstructuur en de operationele vooruitzichten van het bedrijf direct beïnvloeden. Dit is economisch relevant voor aandeelhouders zodra de exacte omvang bekend is.",
+      "risk_nl": "Zonder de volledige inhoud van de overeenkomst en de omvang van de aandelenverkoop is het onduidelijk wat de verwatering of de exacte financiële last is. Dit brengt aanzienlijke uitvoerings- en waarderingsrisico's met zich mee.",
+      "invalidation_nl": "Zolang de formele contractvoorwaarden en de financiële impact niet openbaar worden gemaakt, ontbreken de fundamentele cijfers om een onderbouwde beleggingsbeslissing te nemen.",
+      "is_already_priced": false,
+      "notes": "Raadpleeg het volledige SEC 8-K document voor de specifieke clausules en financiële details."
+    }
+  },
+  {
+    "time": "2026-12-29T21:34:54.054687+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Chenghe Acquisition III Co. (0002047177) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Chenghe Acquisition III Co. heeft op 29 december 2026 een Form 8-K ingediend bij de SEC betreffende Item 5.07 over de indiening van aangelegenheden ter stemming voor aandeelhouders.",
+      "why_nl": "Uitkomsten van aandeelhoudersstemmingen bij een SPAC kunnen cruciaal zijn voor de voortgang of goedkeuring van een naderende fusie of overname. Dit kan directe impact hebben op de waarde van het aandeel.",
+      "risk_nl": "De specifieke uitslag van de stemming en eventuele economische voorwaarden of contractwaarden ontbreken in de huidige melding. Hierdoor is de exacte materiële impact op dit moment onzeker.",
+      "invalidation_nl": "Zonder de officiële stemmingstekst en de concrete uitslag ontbreekt het bewijs van goedkeuring voor een mogelijke transactie.",
+      "is_already_priced": false,
+      "notes": "Alleen feitelijke SEC-indiening vermeld zonder details over de stemresultaten."
+    }
+  },
+  {
+    "time": "2026-12-29T21:34:57.944672+00:00",
+    "symbol": "FILER",
+    "title": "8-K - DUOS TECHNOLOGIES GROUP, INC. (0001396536) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Duos Technologies Group heeft op 29 december 2026 een Form 8-K ingediend bij de SEC betreffende een materiële definitieve overeenkomst (Item 1.01) en Regulation FD-informatie (Item 7.01). De specifieke financiële voorwaarden of contractwaarde zijn in deze samenvatting niet vermeld.",
+      "why_nl": "Een materiële definitieve overeenkomst kan duiden op significante zakelijke activiteiten of contracten die de waarde van het aandeel kunnen beïnvloeden. Dit vereist echter verdere details over de inhoud van de deal om de economische impact te bepalen.",
+      "risk_nl": "Zonder de volledige tekst van het 8-K-rapport en de specifieke contractvoorwaarden is het onduidelijk of de overeenkomst direct winstgevend of verwaterend is voor aandeelhouders. Ook ontbreekt informatie over mogelijke opschortende voorwaarden.",
+      "invalidation_nl": "Als uit de volledige documentatie blijkt dat de overeenkomst geen materiële omzet of winst genereert voor de belegger, vervalt de economische waarde.",
+      "is_already_priced": false,
+      "notes": "Bronverificatie vereist inzage in de volledige SEC-filing om de details van Item 1.01 te bevestigen."
+    }
+  },
+  {
+    "time": "2026-12-29T21:34:58.768816+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Werewolf Therapeutics, Inc. (0001785530) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:34:59.512787+00:00",
+    "symbol": "FILER",
+    "title": "8-K - FRIEDMAN INDUSTRIES INC (0000039092) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:00.266724+00:00",
+    "symbol": "FILER",
+    "title": "8-K - AXON ENTERPRISE, INC. (0001069183) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:01.107675+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Solidion Technology Inc. (0001881551) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:01.939858+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Alchemy Investments Acquisition Corp 1 (0001901336) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:02.732760+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Crown Reserve Acquisition Corp. I (0002070887) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:03.541171+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Constellation Acquisition Corp I (0001834032) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:04.327156+00:00",
+    "symbol": "FILER",
+    "title": "8-K - AVIAT NETWORKS, INC. (0001377789) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:05.205406+00:00",
+    "symbol": "FILER",
+    "title": "8-K - INSULET CORP (0001145197) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:05.945202+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Cycurion, Inc. (0001868419) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:06.918864+00:00",
+    "symbol": "FILER",
+    "title": "8-K - GP-Act III Acquisition Corp. (0001834526) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:07.637805+00:00",
+    "symbol": "FILER",
+    "title": "8-K - OpenWorld, Inc. (0001104038) (Filer)",
+    "score": 11,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
+  },
+  {
+    "time": "2026-12-29T21:35:08.483494+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Cohen & Co Inc. (0001270436) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "UNAVAILABLE",
+      "confidence": 0,
+      "summary_nl": "Secondaire review niet uitgevoerd wegens drukte.",
+      "why_nl": "De bron- en eventregels zijn wel gehaald.",
+      "risk_nl": "Controleer details in de originele bron.",
+      "invalidation_nl": "Geen tweede review beschikbaar."
+    }
   }
 ]
