@@ -2,31 +2,31 @@
   "fmp_press_release": {
     "success": 3,
     "errors": 4,
-    "last": "2026-12-28T15:48:08.650336+00:00",
+    "last": "2026-12-29T00:18:59.381624+00:00",
     "detail": "402 Client Error: Payment Required for url: https://financialmodelingprep.com/stable/news/press-releases-latest?page=0&limit=60&apikey=1cU4dJY7PJhmFHa0TpBJ0nRK0xmcuf39"
   },
   "sec": {
-    "success": 1344,
+    "success": 1345,
     "errors": 1280,
-    "last": "2026-12-28T15:48:17.979325+00:00",
+    "last": "2026-12-29T00:19:00.231295+00:00",
     "detail": "90 rows"
   },
   "fmp_stock": {
     "success": 3,
     "errors": 4,
-    "last": "2026-12-28T15:48:18.135101+00:00",
+    "last": "2026-12-29T00:19:00.574899+00:00",
     "detail": "402 Client Error: Payment Required for url: https://financialmodelingprep.com/stable/news/stock-latest?page=0&limit=70&apikey=1cU4dJY7PJhmFHa0TpBJ0nRK0xmcuf39"
   },
   "fmp_general": {
     "success": 3,
     "errors": 4,
-    "last": "2026-12-28T15:48:18.289917+00:00",
+    "last": "2026-12-29T00:19:00.688306+00:00",
     "detail": "402 Client Error: Payment Required for url: https://financialmodelingprep.com/stable/news/general-latest?page=0&limit=50&apikey=1cU4dJY7PJhmFHa0TpBJ0nRK0xmcuf39"
   },
   "google": {
-    "success": 1404,
+    "success": 1405,
     "errors": 0,
-    "last": "2026-12-28T15:48:19.798696+00:00",
-    "detail": "20 rows"
+    "last": "2026-12-29T00:19:02.034882+00:00",
+    "detail": "17 rows"
   }
 }
