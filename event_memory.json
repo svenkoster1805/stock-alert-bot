@@ -5182,5 +5182,11 @@
     "symbol": "FILER",
     "title": "8-K - Cohen & Co Inc. (0001270436) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "63cc3e8ced926b4064062e93638f4694a7ddaa06d0695285c73ddd8ebc6b4eed": {
+    "first_alert_at": "2026-12-30T13:48:27.342001+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Fermi Inc. (0002071778) (Filer)",
+    "event_family": "M_AND_A"
   }
 }

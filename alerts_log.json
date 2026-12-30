@@ -20961,5 +20961,30 @@
       "risk_nl": "Controleer details in de originele bron.",
       "invalidation_nl": "Geen tweede review beschikbaar."
     }
+  },
+  {
+    "time": "2026-12-30T13:48:35.715314+00:00",
+    "symbol": "FILER",
+    "company": "Fermi Inc. (0002071778) (Filer)",
+    "event_key": "63cc3e8ced926b4064062e93638f4694a7ddaa06d0695285c73ddd8ebc6b4eed",
+    "event_family": "M_AND_A",
+    "title": "8-K - Fermi Inc. (0002071778) (Filer)",
+    "publisher": "SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/0001213900-26-133866-index.htm",
+    "news_age_minutes": 1,
+    "price_at_alert": null,
+    "day_change_pct": null,
+    "relative_volume": null,
+    "fastlane_score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Fermi Inc. heeft op 30 december 2026 een Form 8-K ingediend bij de SEC betreffende een materiële definitieve overeenkomst (Item 1.01).",
+      "why_nl": "Een materiële definitieve overeenkomst kan duiden op een strategische overname of fusie die de bedrijfsstructuur en waarde beïnvloedt.",
+      "risk_nl": "De specifieke contractwaarde, voorwaarden en financiële details ontbreken in de huidige samenvatting van de indiening.",
+      "invalidation_nl": "Zonder openbaarmaking van de financiële voorwaarden en de aard van de overeenkomst ontbreekt de basis voor een onderbouwde trade.",
+      "is_already_priced": false,
+      "notes": "Wacht op de volledige inhoud van de exhibit of verdere details over de transactie."
+    }
   }
 ]

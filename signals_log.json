@@ -13176,5 +13176,21 @@
       "risk_nl": "Controleer details in de originele bron.",
       "invalidation_nl": "Geen tweede review beschikbaar."
     }
+  },
+  {
+    "time": "2026-12-30T13:48:35.328175+00:00",
+    "symbol": "FILER",
+    "title": "8-K - Fermi Inc. (0002071778) (Filer)",
+    "score": 13,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Fermi Inc. heeft op 30 december 2026 een Form 8-K ingediend bij de SEC betreffende een materiële definitieve overeenkomst (Item 1.01).",
+      "why_nl": "Een materiële definitieve overeenkomst kan duiden op een strategische overname of fusie die de bedrijfsstructuur en waarde beïnvloedt.",
+      "risk_nl": "De specifieke contractwaarde, voorwaarden en financiële details ontbreken in de huidige samenvatting van de indiening.",
+      "invalidation_nl": "Zonder openbaarmaking van de financiële voorwaarden en de aard van de overeenkomst ontbreekt de basis voor een onderbouwde trade.",
+      "is_already_priced": false,
+      "notes": "Wacht op de volledige inhoud van de exhibit of verdere details over de transactie."
+    }
   }
 ]
