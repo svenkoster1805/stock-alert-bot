@@ -13192,5 +13192,21 @@
       "is_already_priced": false,
       "notes": "Wacht op de volledige inhoud van de exhibit of verdere details over de transactie."
     }
+  },
+  {
+    "time": "2026-12-31T14:00:28.161775+00:00",
+    "symbol": "FILER",
+    "title": "8-K - INTELLIGENT BIO SOLUTIONS INC. (0001725430) (Filer)",
+    "score": 12,
+    "review": {
+      "verdict": "WAIT_FOR_CONFIRMATION",
+      "confidence": 1,
+      "summary_nl": "Intelligent Bio Solutions Inc. heeft op 31 december 2026 een Form 8-K ingediend bij de SEC over het aangaan van een materiële definitieve overeenkomst (Item 1.01). Verdere financiële details of contractwaarden ontbreken in de samenvatting.",
+      "why_nl": "Een materiële definitieve overeenkomst kan operationeel of strategisch van aard zijn, maar zonder openbaarmaking van de inhoud is de economische impact niet te kwantificeren.",
+      "risk_nl": "De exacte voorwaarden, omvang en financiële implicaties van de overeenkomst zijn op dit moment volledig onbekend. Dit brengt substantiële uitvoerings- en waarderingsrisico's met zich mee.",
+      "invalidation_nl": "Zolang de concrete contractvoorwaarden en financiële details niet bekend zijn gemaakt, ontbreken de fundamentele feiten om een positie te rechtvaardigen.",
+      "is_already_priced": false,
+      "notes": "Wachten op de volledige inhoud van de 8-K filing voor verdere analyse."
+    }
   }
 ]

@@ -5188,5 +5188,11 @@
     "symbol": "FILER",
     "title": "8-K - Fermi Inc. (0002071778) (Filer)",
     "event_family": "M_AND_A"
+  },
+  "4ceec1273581bfd8b5b94c0d015e88e99849c08ee4aade5abc9012712704e7ce": {
+    "first_alert_at": "2026-12-31T14:00:26.995103+00:00",
+    "symbol": "FILER",
+    "title": "8-K - INTELLIGENT BIO SOLUTIONS INC. (0001725430) (Filer)",
+    "event_family": "M_AND_A"
   }
 }
